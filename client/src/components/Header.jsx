@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { ChevronDown, GraduationCap, Menu, X, Lock } from 'lucide-react';
+import { ChevronDown, GraduationCap, Menu, X } from 'lucide-react';
 
-export default function Header({ lang, setLang, onOpenEnroll, onOpenAdmin }) {
+export default function Header({ lang, setLang, onOpenEnroll }) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const location = useLocation();
 
@@ -141,9 +141,7 @@ export default function Header({ lang, setLang, onOpenEnroll, onOpenAdmin }) {
 
               {/* Contact Us */}
               <li>
-               <button className="mobile-admin-btn" onClick={() => { setMobileOpen(false); onOpenAdmin && onOpenAdmin(); }}>
-  🔒 Admin Login
-</button>
+             <Link to="/contact" onClick={() => setMobileOpen(false)}>Contact Us</Link>
               </li>
             </ul>
           </nav>
@@ -156,14 +154,8 @@ export default function Header({ lang, setLang, onOpenEnroll, onOpenAdmin }) {
               <button className={`lang-btn ${lang === 'hi' ? 'active' : ''}`} onClick={() => setLang('hi')}>हि</button>
             </div>
 
-           <button 
-  className="admin-lock-btn" 
-  onClick={() => onOpenAdmin && onOpenAdmin()}
-  title="Admin Login"
-  aria-label="Admin Login"
->
-  <Lock size={22} strokeWidth={2.5} />
-  <span>Admin</span>
+          <button className="btn-get-started" onClick={() => onOpenEnroll('UPSC CSE 2026-27')}>
+  Get Started
 </button>
 
             <button className="mobile-menu-toggle" onClick={() => setMobileOpen(!mobileOpen)} aria-label="Menu">
