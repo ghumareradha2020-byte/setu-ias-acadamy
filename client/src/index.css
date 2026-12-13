@@ -886,15 +886,32 @@ body {
   box-shadow: 0 10px 25px rgba(0,0,0,0.3) !important;
 }
 
-/* --- FINAL MOBILE 100% FIX - Ha saglyat shevti - Ha jinkel --- */
+/* --- FINAL MOBILE 100% FIX --- */
 @media (max-width: 1140px) {
   .nav-container { flex-wrap: wrap !important; padding: 10px 14px !important; }
   .nav-links, .desktop-nav { display: none !important; }
   .mobile-menu-toggle { display: inline-flex !important; }
   .brand-text h1 { font-size: 1.15rem !important; }
   .brand-text p { font-size: 0.58rem !important; letter-spacing: 0.3px !important; }
-  .mobile-nav-drawer { display: flex !important; flex-direction: column !important; width: 100% !important; padding: 14px 16px !important; }
-  .mobile-nav-drawer a { font-size: 15px !important; padding: 12px 0 !important; color: #0B1D3A !important; text-decoration: none !important; font-weight: 600 !important; border-bottom: 1px solid #F1F5F9 !important; }
+  /* Mobile Menu - Purna Scroll - Haach main fix */
+  .mobile-nav-drawer {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    max-height: calc(100vh - 160px) !important;
+    overflow-y: auto !important;
+    padding: 14px 16px 100px 16px !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+  .mobile-nav-drawer a {
+    font-size: 16px !important;
+    padding: 14px 0 !important;
+    color: #0B1D3A !important;
+    text-decoration: none !important;
+    font-weight: 600 !important;
+    border-bottom: 1px solid #F1F5F9 !important;
+    flex-shrink: 0 !important;
+  }
 }
 @media (max-width: 992px) {
   .hero-container, .whats-new-grid, .yt-showcase-grid, .admin-grid, .subpage-overview-grid { grid-template-columns: 1fr !important; gap: 24px !important; }
@@ -902,13 +919,10 @@ body {
   .section-wrap { padding: 44px 16px !important; }
 }
 @media (max-width: 640px) {
-  /* Ticker + Navbar - Kapu naye */
   .top-ticker { font-size: 0.68rem !important; padding: 6px 10px !important; gap: 6px !important; flex-wrap: wrap !important; }
   .ticker-enroll-btn { font-size: 0.62rem !important; padding: 3px 8px !important; }
   .live-badge { font-size: 0.62rem !important; padding: 2px 8px !important; }
   .logo-emblem { width: 38px !important; height: 38px !important; }
-
-  /* Hero - 82vh kadhla - Kapnar nahi, ekavar ek basnar nahi */
   .hero-section {
     min-height: auto !important;
     padding: 28px 14px 30px 14px !important;
@@ -922,8 +936,6 @@ body {
   .hero-cta-group { flex-direction: column !important; gap: 10px !important; margin-bottom: 20px !important; }
   .btn-primary-lg, .btn-outline-lg { width: 100% !important; justify-content: center !important; padding: 12px !important; font-size: 0.88rem !important; }
   .hero-quick-panel { width: 100% !important; }
-
-  /* Stats - 1000+ / 15+ Yrs / 100% - Eka line madhe */
   .hero-stats {
     display: grid !important;
     grid-template-columns: repeat(3, 1fr) !important;
@@ -933,17 +945,11 @@ body {
   .stat-box { min-width: 0 !important; }
   .stat-box h3 { font-size: 1.3rem !important; white-space: nowrap !important; line-height: 1.1 !important; }
   .stat-box p { font-size: 0.66rem !important; line-height: 1.3 !important; word-break: break-word !important; }
-
-  /* Section / Grid - 1 Column */
   .batches-grid, .toppers-grid, .campus-gallery-grid { grid-template-columns: 1fr !important; }
   .section-header h2 { font-size: 1.6rem !important; }
-
-  /* Footer - Lock madhech + Floating var basu naye */
   .footer { padding: 36px 16px 110px 16px !important; }
   .footer-grid { grid-template-columns: 1fr !important; }
   .footer-bottom { flex-direction: column !important; justify-content: center !important; text-align: center !important; gap: 6px !important; font-size: 0.78rem !important; }
-
-  /* Floating - Mobile la Bajula Bajula - 2 Button eka line madhe */
   .floating-contact {
     left: 10px !important;
     right: 10px !important;
