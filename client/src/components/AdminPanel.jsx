@@ -4,7 +4,7 @@ import { Lock, PlusCircle, Trash2, ArrowLeft, Youtube, Bell, Award, LogOut, Exte
 
 export default function AdminPanel({ portalData, onRefreshPortal }) {
   const navigate = useNavigate();
-  const API_URL = import.meta.env.VITE_API_URL || '';
+  const API_URL = import.meta.env.VITE_API_URL || 'https://setu-ias-academy-server.vercel.app';
   const [token, setToken] = useState(() => sessionStorage.getItem('setu_pg_admin_token') || '');
   const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
