@@ -1,0 +1,74 @@
+import React from 'react';
+import { Link } from 'react-router-dom';
+import { Lock } from 'lucide-react';
+
+export default function Footer({ onOpenEnroll }) {
+  return (
+    <footer className="footer">
+      <div className="footer-grid">
+        <div>
+          <h3 style={{ color: '#fff', fontSize: '1.5rem', fontWeight: 800, marginBottom: '10px' }}>
+            SETU <span style={{ color: '#F59E0B' }}>IAS</span>
+          </h3>
+          <p style={{ fontSize: '0.9rem', lineHeight: 1.7, marginBottom: '16px' }}>
+            SETU IAS Academy empowers UPSC and MPSC aspirants through structured mentorship, bilingual study material, and result-driven test series in Pune and across Maharashtra.
+          </p>
+          <p style={{ color: '#FCD34D', fontWeight: 800, fontSize: '1rem' }}>📞 Direct Helpline: +91 9699689749</p>
+        </div>
+
+        <div>
+          <h4>About &amp; Programmes</h4>
+          <ul>
+            <li><Link to="/our-founders">Our Founders</Link></li>
+            <li><Link to="/why-choose-us">Why Choose SETU IAS</Link></li>
+            <li><Link to="/upsc-courses">UPSC CSE Courses</Link></li>
+            <li><Link to="/mpsc-courses">MPSC Rajyaseva Courses</Link></li>
+            <li><Link to="/mpsc-combine">MPSC Combine (Gr. B &amp; C)</Link></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Student Resources</h4>
+          <ul>
+            <li><Link to="/current-affairs">Daily Current Affairs</Link></li>
+            <li><Link to="/admissions">Admissions 2026-27</Link></li>
+            <li><Link to="/test-series">All-India Test Series</Link></li>
+            <li><Link to="/recent-selections">Recent Selections</Link></li>
+            <li><Link to="/toppers-talk">Topper&apos;s Talk</Link></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Campus &amp; Counselling</h4>
+          <p style={{ fontSize: '0.88rem', marginBottom: '10px' }}>📍 Sadashiv Peth / FC Road Academic Hub, Pune, Maharashtra</p>
+          <p style={{ fontSize: '0.88rem', marginBottom: '10px' }}>📱 Call / WhatsApp: <strong>+91 9699689749</strong></p>
+          <p style={{ fontSize: '0.88rem', marginBottom: '14px' }}>✉️ admissions@setuias.in</p>
+          <button className="btn-enroll" onClick={() => onOpenEnroll('UPSC CSE 2026-27')}>Book Free Counselling</button>
+        </div>
+      </div>
+
+      <div className="footer-bottom">
+        <p>© 2026 SETU IAS Academy. All Rights Reserved.</p>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
+          <span>Empowering Future Civil Servants of India 🇮🇳</span>
+          {/* Hidden Admin Portal Icon Only (No Text Name) */}
+          <Link
+            to="/owner-console"
+            aria-label="Console"
+            style={{
+              color: '#334155',
+              opacity: 0.45,
+              display: 'inline-flex',
+              alignItems: 'center',
+              transition: 'opacity 0.2s'
+            }}
+            onMouseEnter={(e) => (e.currentTarget.style.opacity = '0.9')}
+            onMouseLeave={(e) => (e.currentTarget.style.opacity = '0.45')}
+          >
+            <Lock size={14} />
+          </Link>
+        </div>
+      </div>
+    </footer>
+  );
+}
