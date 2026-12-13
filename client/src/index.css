@@ -826,38 +826,3 @@ body {
     grid-template-columns: 1fr;
   }
 }
-/* --- SETU Mobile + Admin Lock Fix --- */
-.admin-lock-btn{
-  display:flex; align-items:center; justify-content:center; gap:6px;
-  width:44px; height:44px; min-width:44px;
-  background:#FFB800; color:#0A1931;
-  border:none; border-radius:999px;
-  font-weight:800; cursor:pointer;
-  box-shadow:0 4px 12px rgba(0,0,0,0.2);
-  flex-shrink:0;
-}
-.admin-lock-btn span{ display:none; }
-@media(min-width:768px){
-  .admin-lock-btn{ width:auto; padding:0 16px; }
-  .admin-lock-btn span{ display:inline; font-size:14px; }
-}
-.mobile-admin-btn{
-  width:100%; padding:14px; margin-top:10px;
-  background:#FFB800; border:none; border-radius:10px;
-  font-weight:800; font-size:16px; text-align:center; color:#0A1931;
-}
-@media(max-width:640px){
-  .floating-contact{
-    flex-direction:column !important;
-    gap:8px !important;
-    right:12px !important;
-    bottom:12px !important;
-    left:12px !important;
-  }
-  .float-btn{
-    width:100% !important;
-    justify-content:center !important;
-    font-size:13px !important;
-    padding:10px !important;
-  }
-}
