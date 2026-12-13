@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, useLocation, useNavigate } from 'react-router-dom';
 import { Phone, MessageCircle, X } from 'lucide-react';
 import { FALLBACK_PORTAL_DATA } from './data/pagesData';
 import Header from './components/Header';
@@ -37,6 +37,8 @@ function ScrollToTop() {
 
 function AppContent() {
   const location = useLocation();
+  const navigate = useNavigate();
+  const API_URL = import.meta.env.VITE_API_URL || 'https://setu-ias-academy-server.vercel.app';
   const [lang, setLang] = useState(() => localStorage.getItem('setu_ias_lang') || 'en');
   const [portalData, setPortalData] = useState(FALLBACK_PORTAL_DATA);
   const [dbConnected, setDbConnected] = useState(false);
@@ -46,7 +48,7 @@ function AppContent() {
 
   const fetchPortalFromPostgres = useCallback(async () => {
     try {
-      const res = await fetch('/api/portal');
+      const res = await fetch(`${API_URL}/api/portal`);
       if (res.ok) {
         const data = await res.json();
         setPortalData({
@@ -59,7 +61,7 @@ function AppContent() {
     } catch {
       setDbConnected(false);
     }
-  }, []);
+  }, [API_URL]);
 
   useEffect(() => {
     fetchPortalFromPostgres();
@@ -91,7 +93,7 @@ function AppContent() {
     };
 
     try {
-      await fetch('/api/leads', {
+      await fetch(`${API_URL}/api/leads`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload)
@@ -113,7 +115,7 @@ function AppContent() {
   return (
     <div key={location.pathname}>
       <ScrollToTop />
-      <Header lang={lang} setLang={setLang} onOpenEnroll={openModalWithCourse} />
+      <Header lang={lang} setLang={setLang} onOpenEnroll={openModalWithCourse} onOpenAdmin={() => navigate('/owner-console')} />
 
       <Routes location={location} key={location.pathname}>
         <Route
