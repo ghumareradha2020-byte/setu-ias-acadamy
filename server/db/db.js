@@ -8,11 +8,8 @@ dotenv.config();
 const { Pool } = pg;
 
 export const pool = new Pool({
-  host: process.env.PGHOST || 'localhost',
-  port: Number(process.env.PGPORT || 5432),
-  database: process.env.PGDATABASE || 'SETU',
-  user: process.env.PGUSER || 'postgres',
-  password: process.env.PGPASSWORD || 'Radha',
+  connectionString: process.env.DATABASE_URL,
+  ssl: { rejectUnauthorized: false },
 });
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
