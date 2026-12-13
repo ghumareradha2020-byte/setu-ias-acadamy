@@ -4,6 +4,7 @@ import { Lock, PlusCircle, Trash2, ArrowLeft, Youtube, Bell, Award, LogOut, Exte
 
 export default function AdminPanel({ portalData, onRefreshPortal }) {
   const navigate = useNavigate();
+  const API_URL = import.meta.env.VITE_API_URL || '';
   const [token, setToken] = useState(() => sessionStorage.getItem('setu_pg_admin_token') || '');
   const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
@@ -26,7 +27,7 @@ export default function AdminPanel({ portalData, onRefreshPortal }) {
     const cleanPass = password.trim();
 
     try {
-      const res = await fetch('/api/admin/login', {
+      const res = await fetch(`${API_URL}/api/admin/login`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ username: cleanUser, password: cleanPass })
@@ -67,7 +68,7 @@ export default function AdminPanel({ portalData, onRefreshPortal }) {
 
   const handleLogout = async () => {
     try {
-      await fetch('/api/admin/logout', {
+      await fetch(`${API_URL}/api/admin/logout`, {
         method: 'POST',
         headers: { 'x-admin-token': token }
       });
@@ -91,7 +92,7 @@ export default function AdminPanel({ portalData, onRefreshPortal }) {
     e.preventDefault();
     setLoading(true);
     try {
-      const res = await fetch('/api/announcements', {
+      const res = await fetch(`${API_URL}/api/announcements`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'x-admin-token': token },
         body: JSON.stringify(annForm)
@@ -100,17 +101,23 @@ export default function AdminPanel({ portalData, onRefreshPortal }) {
         setAnnForm({ date: '', tag: 'NEW UPDATE', title: '', desc: '' });
         await onRefreshPortal();
         alert('Latest Announcement saved & published live!');
+      } else {
+        alert('Save Fail zala! Backend / Token check kar.');
       }
+    } catch {
+      alert('Backend la connect hot nahi! VITE_API_URL check kar.');
     } finally {
       setLoading(false);
     }
   };
 
   const deleteAnnouncement = async (id) => {
-    await fetch(`/api/announcements/${id}`, {
+    if (!confirm('Delete karaycha ka?')) return;
+    const res = await fetch(`${API_URL}/api/announcements/${id}`, {
       method: 'DELETE',
       headers: { 'x-admin-token': token }
     });
+    if (!res.ok) alert('Delete Fail zala! Token / Backend check kar.');
     await onRefreshPortal();
   };
 
@@ -118,7 +125,7 @@ export default function AdminPanel({ portalData, onRefreshPortal }) {
     e.preventDefault();
     setLoading(true);
     try {
-      const res = await fetch('/api/videos', {
+      const res = await fetch(`${API_URL}/api/videos`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'x-admin-token': token },
         body: JSON.stringify(vidForm)
@@ -127,17 +134,23 @@ export default function AdminPanel({ portalData, onRefreshPortal }) {
         setVidForm({ title: '', faculty: 'SETU IAS Faculty', time: 'Just Now', youtubeUrl: '' });
         await onRefreshPortal();
         alert('Latest YouTube Video saved & published live!');
+      } else {
+        alert('Save Fail zala! Backend / Token check kar.');
       }
+    } catch {
+      alert('Backend la connect hot nahi! VITE_API_URL check kar.');
     } finally {
       setLoading(false);
     }
   };
 
   const deleteVideo = async (id) => {
-    await fetch(`/api/videos/${id}`, {
+    if (!confirm('Delete karaycha ka?')) return;
+    const res = await fetch(`${API_URL}/api/videos/${id}`, {
       method: 'DELETE',
       headers: { 'x-admin-token': token }
     });
+    if (!res.ok) alert('Delete Fail zala! Token / Backend check kar.');
     await onRefreshPortal();
   };
 
@@ -145,7 +158,7 @@ export default function AdminPanel({ portalData, onRefreshPortal }) {
     e.preventDefault();
     setLoading(true);
     try {
-      const res = await fetch('/api/toppers', {
+      const res = await fetch(`${API_URL}/api/toppers`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'x-admin-token': token },
         body: JSON.stringify(topForm)
@@ -154,17 +167,23 @@ export default function AdminPanel({ portalData, onRefreshPortal }) {
         setTopForm({ name: '', rank: '', photo: '', quote: '' });
         await onRefreshPortal();
         alert('Student Result saved & published live!');
+      } else {
+        alert('Save Fail zala! Backend / Token check kar.');
       }
+    } catch {
+      alert('Backend la connect hot nahi! VITE_API_URL check kar.');
     } finally {
       setLoading(false);
     }
   };
 
   const deleteTopper = async (id) => {
-    await fetch(`/api/toppers/${id}`, {
+    if (!confirm('Delete karaycha ka?')) return;
+    const res = await fetch(`${API_URL}/api/toppers/${id}`, {
       method: 'DELETE',
       headers: { 'x-admin-token': token }
     });
+    if (!res.ok) alert('Delete Fail zala! Token / Backend check kar.');
     await onRefreshPortal();
   };
 
@@ -304,7 +323,6 @@ export default function AdminPanel({ portalData, onRefreshPortal }) {
         </div>
       </div>
 
-      {/* Strictly 3 Tabs Only */}
       <div className="admin-tabs">
         <button className={`admin-tab ${activeTab === 'announcements' ? 'active' : ''}`} onClick={() => setActiveTab('announcements')}>
           <Bell size={16} /> Latest Announcements ({portalData.announcements.length})
