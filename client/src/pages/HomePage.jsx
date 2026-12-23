@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { Sparkles, ArrowRight, Download, Play, Youtube, Bell, FileText, PhoneCall, BookOpen, Award, Users } from 'lucide-react';
+import { Sparkles, ArrowRight, Download, Play, Youtube, Bell, FileText, PhoneCall, BookOpen, MapPin, Mail } from 'lucide-react';
 
 export default function HomePage({ portalData, dbConnected, onOpenEnroll }) {
   const [activeVideo, setActiveVideo] = useState(portalData.videos[0]);
@@ -92,6 +92,19 @@ export default function HomePage({ portalData, dbConnected, onOpenEnroll }) {
               <button type="button" className="btn-submit-full" onClick={() => onOpenEnroll('UPSC CSE 2026-27')} style={{ marginTop: '14px', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px' }}>
                 <PhoneCall size={17} /> Request Free Callback
               </button>
+
+              {/* Direct Contact Strip */}
+              <div style={{ marginTop: '14px', paddingTop: '12px', borderTop: '1px solid #E2E8F0', fontSize: '0.84rem', color: '#334155', display: 'flex', flexDirection: 'column', gap: '6px' }}>
+                <a href="tel:+919404982490" style={{ display: 'flex', alignItems: 'center', gap: '7px', color: '#0B1D3A', fontWeight: 700, textDecoration: 'none' }}>
+                  <PhoneCall size={14} color="#991B1B" /> +91 9404982490
+                </a>
+                <a href="mailto:admissions@setuias.in" style={{ display: 'flex', alignItems: 'center', gap: '7px', color: '#0B1D3A', fontWeight: 600, textDecoration: 'none' }}>
+                  <Mail size={14} color="#991B1B" /> admissions@setuias.in
+                </a>
+                <a href="https://share.google/BDigdJlwzZxx9dlUIdd" target="_blank" rel="noopener noreferrer" style={{ display: 'flex', alignItems: 'center', gap: '7px', color: '#991B1B', fontWeight: 600, textDecoration: 'underline' }}>
+                  <MapPin size={14} color="#991B1B" /> View Campus Location on Google Maps
+                </a>
+              </div>
             </div>
           </div>
         </div>
