@@ -13,7 +13,7 @@ export default function Footer({ onOpenEnroll }) {
           <p style={{ fontSize: '0.9rem', lineHeight: 1.7, marginBottom: '16px' }}>
             SETU IAS Academy empowers UPSC and MPSC aspirants through structured mentorship, bilingual study material, and result-driven test series in Pune and across Maharashtra.
           </p>
-          <p style={{ color: '#FCD34D', fontWeight: 800, fontSize: '1rem' }}>📞 Direct Helpline: +91 9699689749</p>
+          <p style={{ color: '#FCD34D', fontWeight: 800, fontSize: '1rem' }}>📞 Direct Helpline: +91 9404982490</p>
         </div>
 
         <div>
@@ -40,8 +40,18 @@ export default function Footer({ onOpenEnroll }) {
 
         <div>
           <h4>Campus &amp; Counselling</h4>
-          <p style={{ fontSize: '0.88rem', marginBottom: '10px' }}>📍 Sadashiv Peth / FC Road Academic Hub, Pune, Maharashtra</p>
-          <p style={{ fontSize: '0.88rem', marginBottom: '10px' }}>📱 Call / WhatsApp: <strong>+91 9699689749</strong></p>
+          <p style={{ fontSize: '0.88rem', marginBottom: '10px' }}>
+            📍{' '}
+            <a
+              href="https://share.google/BDigdJlwzZxx9dlUIdd"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{ color: 'inherit', textDecoration: 'underline' }}
+            >
+              Sadashiv Peth / FC Road Academic Hub, Pune, Maharashtra
+            </a>
+          </p>
+          <p style={{ fontSize: '0.88rem', marginBottom: '10px' }}>📱 Call / WhatsApp: <strong>+91 9404982490</strong></p>
           <p style={{ fontSize: '0.88rem', marginBottom: '14px' }}>✉️ admissions@setuias.in</p>
           <button className="btn-enroll" onClick={() => onOpenEnroll('UPSC CSE 2026-27')}>Book Free Counselling</button>
         </div>
