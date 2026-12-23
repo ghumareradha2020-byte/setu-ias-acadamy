@@ -19,9 +19,9 @@ export default function Header({ lang, setLang, onOpenEnroll }) {
         </span>
         <div className="marquee-wrapper">
           <div className="marquee-track">
-            <span>Expert Faculty • Live &amp; Recorded Classes • Comprehensive Study Material Included • Call/WhatsApp: +91 9699689749</span>
+            <span>Expert Faculty • Live &amp; Recorded Classes • Comprehensive Study Material Included • Call/WhatsApp: +91 9404982490</span>
             &nbsp;&nbsp;&nbsp;★&nbsp;&nbsp;&nbsp;
-            <span>Enroll Today — New Online &amp; Offline Batch Starting Soon. Limited Seats Available! • Helpline: +91 9699689749</span>
+            <span>Enroll Today — New Online &amp; Offline Batch Starting Soon. Limited Seats Available! • Helpline: +91 9404982490</span>
           </div>
         </div>
         <button className="ticker-enroll-btn" onClick={() => onOpenEnroll('UPSC CSE 2026-27')}>
@@ -141,7 +141,7 @@ export default function Header({ lang, setLang, onOpenEnroll }) {
 
               {/* Contact Us */}
               <li>
-             <Link to="/contact" onClick={() => setMobileOpen(false)}>Contact Us</Link>
+                <Link to="/contact" onClick={() => setMobileOpen(false)}>Contact Us</Link>
               </li>
             </ul>
           </nav>
@@ -154,9 +154,9 @@ export default function Header({ lang, setLang, onOpenEnroll }) {
               <button className={`lang-btn ${lang === 'hi' ? 'active' : ''}`} onClick={() => setLang('hi')}>हि</button>
             </div>
 
-          <button className="btn-get-started" onClick={() => onOpenEnroll('UPSC CSE 2026-27')}>
-  Get Started
-</button>
+            <button className="btn-get-started" onClick={() => onOpenEnroll('UPSC CSE 2026-27')}>
+              Get Started
+            </button>
 
             <button className="mobile-menu-toggle" onClick={() => setMobileOpen(!mobileOpen)} aria-label="Menu">
               {mobileOpen ? <X size={24} /> : <Menu size={24} />}
