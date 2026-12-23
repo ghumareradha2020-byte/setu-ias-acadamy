@@ -1,5 +1,5 @@
 import React from 'react';
-import { Phone, CheckCircle2, BookOpen, HelpCircle, Sparkles } from 'lucide-react';
+import { Phone, CheckCircle2, BookOpen, HelpCircle, Sparkles, Mail, MapPin } from 'lucide-react';
 import { PAGE_CONTENT } from '../data/pagesData';
 
 export default function SubPage({ pageKey, portalData, onOpenEnroll }) {
@@ -49,7 +49,7 @@ export default function SubPage({ pageKey, portalData, onOpenEnroll }) {
               <img src={data.overview.image || data.heroImg} alt={data.title} />
               <div className="overview-media-caption">
                 <strong>SETU IAS Academic Desk • Pune</strong>
-                <span>Admissions &amp; Mentorship Helpline: +91 9699689749</span>
+                <span>Admissions &amp; Mentorship Helpline: +91 9404982490</span>
               </div>
             </div>
           </div>
@@ -82,12 +82,24 @@ export default function SubPage({ pageKey, portalData, onOpenEnroll }) {
                   <span style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}>
                     <CheckCircle2 size={16} color="#16A34A" /> {card.meta}
                   </span>
-                  <button
-                    onClick={() => onOpenEnroll(card.heading)}
-                    style={{ background: 'var(--navy-900)', color: '#fff', border: 'none', padding: '7px 14px', borderRadius: '8px', fontWeight: 700, cursor: 'pointer' }}
-                  >
-                    Enquire
-                  </button>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                    {card.mapUrl && (
+                      <a
+                        href={card.mapUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        style={{ color: '#991B1B', fontSize: '0.8rem', fontWeight: 700, textDecoration: 'underline' }}
+                      >
+                        Map
+                      </a>
+                    )}
+                    <button
+                      onClick={() => onOpenEnroll(card.heading)}
+                      style={{ background: 'var(--navy-900)', color: '#fff', border: 'none', padding: '7px 14px', borderRadius: '8px', fontWeight: 700, cursor: 'pointer' }}
+                    >
+                      Enquire
+                    </button>
+                  </div>
                 </div>
               </div>
             </div>
@@ -196,12 +208,18 @@ export default function SubPage({ pageKey, portalData, onOpenEnroll }) {
           <div>
             <h3 style={{ fontSize: '1.45rem', marginBottom: '6px' }}>Need Personal Guidance for {data.title}?</h3>
             <p style={{ color: '#CBD5E1', fontSize: '0.92rem' }}>
-              Call or WhatsApp our Pune Admission Desk directly at <strong>+91 9699689749</strong> or open the counselling popup.
+              Call or WhatsApp our Pune Admission Desk directly at <strong>+91 9404982490</strong>, email <strong>admissions@setuias.in</strong>, or open the counselling popup.
             </p>
           </div>
           <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
-            <a href="tel:+919699689749" className="btn-outline-lg">
-              <Phone size={18} /> +91 9699689749
+            <a href="tel:+919404982490" className="btn-outline-lg">
+              <Phone size={18} /> +91 9404982490
+            </a>
+            <a href="mailto:admissions@setuias.in" className="btn-outline-lg">
+              <Mail size={18} /> Email Us
+            </a>
+            <a href="https://share.google/BDigdJlwzZxx9dlUIdd" target="_blank" rel="noopener noreferrer" className="btn-outline-lg">
+              <MapPin size={18} /> Google Map
             </a>
             <button className="btn-primary-lg" onClick={() => onOpenEnroll(data.title)}>
               Request Callback
