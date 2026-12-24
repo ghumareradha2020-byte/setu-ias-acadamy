@@ -195,7 +195,6 @@ export const PAGE_CONTENT = {
     title: 'Our Branches & Study Centres',
     subtitle: 'State-of-the-art digital classrooms, reading halls, and mentorship centres across Maharashtra.',
     heroImg: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1400&q=80',
-    mapUrl: 'https://share.google/BDigdJlwzZxx9dlUIdd',
     overview: {
       heading: 'Connected Learning Hubs Across Pune, Vidarbha, Marathwada & North Maharashtra',
       image: 'https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=80',
@@ -217,8 +216,7 @@ export const PAGE_CONTENT = {
         heading: 'Sadashiv Peth / FC Road Academic Hub, Pune',
         body: 'Flagship offline classrooms, 24x7 air-conditioned Abhyasika (Reading Library), Book House, and Personal Mentorship Cabins.',
         bullets: ['Smart Digital Classrooms', '24x7 Reading Library', 'Direct Founder Mentorship'],
-        meta: 'Helpline: +91 9404982490',
-        mapUrl: 'https://share.google/BDigdJlwzZxx9dlUIdd'
+        meta: 'Helpline: +91 9699689749'
       },
       {
         badge: 'VIDARBHA CENTRE',
@@ -240,13 +238,13 @@ export const PAGE_CONTENT = {
     tableTitle: 'Branch Timings & Facilities',
     tableHeaders: ['Centre Location', 'Facilities Available', 'Office Hours', 'Contact'],
     tableRows: [
-      ['Pune Main Campus', 'Classrooms, Library, Book House, Counselling', '8:00 AM – 8:30 PM', '+91 9404982490'],
-      ['Amravati Centre', 'Test Series, Hybrid Batch, Mentorship', '9:00 AM – 7:00 PM', '+91 9404982490'],
-      ['Nashik Centre', 'MPSC & UPSC Foundation, Test Hall', '9:00 AM – 7:00 PM', '+91 9404982490'],
-      ['Live Online Portal', 'Pan-India Live + Recorded App Access', '24x7 Digital Access', '+91 9404982490']
+      ['Pune Main Campus', 'Classrooms, Library, Book House, Counselling', '8:00 AM – 8:30 PM', '+91 9699689749'],
+      ['Amravati Centre', 'Test Series, Hybrid Batch, Mentorship', '9:00 AM – 7:00 PM', '+91 9699689749'],
+      ['Nashik Centre', 'MPSC & UPSC Foundation, Test Hall', '9:00 AM – 7:00 PM', '+91 9699689749'],
+      ['Live Online Portal', 'Pan-India Live + Recorded App Access', '24x7 Digital Access', '+91 9699689749']
     ],
     faqs: [
-      { q: 'Can I visit the Pune campus for a free demo lecture and library tour?', a: 'Yes, walk-in counselling and demo sessions are open Monday to Saturday between 9:00 AM and 7:00 PM. Call +91 9404982490 to reserve a slot.' }
+      { q: 'Can I visit the Pune campus for a free demo lecture and library tour?', a: 'Yes, walk-in counselling and demo sessions are open Monday to Saturday between 9:00 AM and 7:00 PM. Call +91 9699689749 to reserve a slot.' }
     ]
   },
   'book-house': {
@@ -302,7 +300,7 @@ export const PAGE_CONTENT = {
       ['MPSC Combine Group B & C Express Kit', 'Marathi', '10 Pocket Revision Books', 'Pune Pickup / Speed Post']
     ],
     faqs: [
-      { q: 'Can non-classroom students order SETU IAS printed books by post?', a: 'Yes! Students anywhere in India can order the complete UPSC or MPSC printed book kit via WhatsApp (+91 9404982490) for doorstep courier delivery.' }
+      { q: 'Can non-classroom students order SETU IAS printed books by post?', a: 'Yes! Students anywhere in India can order the complete UPSC or MPSC printed book kit via WhatsApp (+91 9699689749) for doorstep courier delivery.' }
     ]
   },
   'faculty': {
@@ -343,4 +341,175 @@ export const PAGE_CONTENT = {
       },
       {
         badge: 'GEOGRAPHY & ENVIRONMENT',
-        img: '
+        img: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=700&q=80',
+        heading: 'Dr. Snehalata Gokhale',
+        body: 'Map-based learning for Indian & World Geography, Climatology, Biodiversity, and Maharashtra Physiography.',
+        bullets: ['3D Map-Work & Atlas Mastery', 'Climate Change & Ecology', 'Disaster Management GS-III'],
+        meta: 'GS-I & GS-III'
+      }
+    ],
+    tableTitle: 'Core Subject Faculty Matrix',
+    tableHeaders: ['Subject Domain', 'Lead Faculty', 'Teaching Experience', 'Medium'],
+    tableRows: [
+      ['Indian Polity & Ethics', 'Prof. Shantaram Deshmukh', '18+ Years', 'English & Marathi'],
+      ['Indian Economy & Agriculture', 'Prof. Rajeshwar Joshi', '14+ Years', 'English & Marathi'],
+      ['Modern History & Culture', 'Prof. Vikramaditya Patil', '12+ Years', 'English, Marathi & Hindi'],
+      ['Geography & Environment', 'Dr. Snehalata Gokhale', '11+ Years', 'English & Marathi']
+    ],
+    faqs: [
+      { q: 'Do the same senior faculty teach both offline Pune batches and online batches?', a: 'Yes, our online batches are live-streamed directly from the Pune classroom taught by the exact same senior faculty team.' }
+    ]
+  },
+  'publications': {
+    tag: 'ABOUT SETU IAS • MAGAZINES',
+    title: 'Monthly Magazines & Digital Publications',
+    subtitle: 'Free and subscription-based monthly current affairs magazines, Yojana/Kurukshetra summaries, and Mains compendiums.',
+    heroImg: 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1400&q=80',
+    overview: {
+      heading: 'Monthly Current Affairs & Mains Value-Addition Publications',
+      image: 'https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=900&q=80',
+      paragraphs: [
+        'Our Academic Research Desk publishes monthly and annual revision compendiums that distill The Hindu, Indian Express, PIB, Yojana, Kurukshetra, and Lokrajya into crisp GS-categorized notes.',
+        'Every edition includes Prelims practice MCQs, Mains model questions, government scheme trackers, and international relations maps.'
+      ],
+      highlights: [
+        'SETU Manthan Monthly Magazine available in free downloadable PDF format',
+        'Mains 365 Issue-Based Compendiums before UPSC & MPSC Mains',
+        'Special Maharashtra Economic Survey & Budget Summary in Marathi & English',
+        'CSAT & Aptitude Formula Handbook for quick pre-exam revision'
+      ]
+    },
+    cards: [
+      {
+        badge: 'MONTHLY MAGAZINE',
+        img: 'https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=80',
+        heading: 'SETU Manthan — Monthly Current Affairs',
+        body: 'Comprehensive monthly compilation of national, international, economic, and Maharashtra state affairs categorized GS-paper wise.',
+        bullets: ['GS-I to GS-IV Segregated Articles', '100 Monthly Prelims Practice MCQs', 'Yojana & Kurukshetra Gist'],
+        meta: 'Free PDF + Print Edition'
+      },
+      {
+        badge: 'MAINS COMPENDIUM',
+        img: 'https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=80',
+        heading: 'SETU Dnyan-Setu — Mains 365 Revision',
+        body: 'Issue-based editorial analysis with ready-to-use data points, committee recommendations, and model Mains questions.',
+        bullets: ['Supreme Court Judgments Digest', '2nd ARC & Committee Highlights', 'Ready Introductions & Conclusions'],
+        meta: 'UPSC & MPSC Mains'
+      },
+      {
+        badge: 'CSAT & APTITUDE',
+        img: 'https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=700&q=80',
+        heading: 'CSAT Formula & Reading Comprehension Handbook',
+        body: 'High-yield shortcuts for Quantitative Aptitude, Logical Reasoning, and Passage Inference.',
+        bullets: ['Passage Assumption & Inference Rules', 'Number System & Permutation Tricks', '10 Solved CSAT Practice Sets'],
+        meta: 'Prelims Paper-II'
+      }
+    ],
+    tableTitle: 'Latest Digital Publications (Free Download)',
+    tableHeaders: ['Publication Title', 'Coverage', 'Format', 'Download'],
+    tableRows: [
+      ['SETU IAS Course Prospectus 2026-27', 'All Batches & Fee Structure', 'PDF', '/pdfs/SETU_IAS_Prospectus_2026_27.pdf'],
+      ['UPSC Prelims 2026 GS-I Answer Key', 'Detailed Explanations', 'PDF', '/pdfs/UPSC_Prelims_2026_GS1_AnswerKey.pdf'],
+      ['Daily Current Affairs Revision Capsule', 'The Hindu, IE & PIB', 'PDF', '/pdfs/Daily_Current_Affairs_Capsule.pdf']
+    ],
+    faqs: [
+      { q: 'Are SETU IAS monthly current affairs PDFs free for all aspirants?', a: 'Yes, our daily editorial capsules and monthly digital magazines are freely downloadable from the Student Portal.' }
+    ]
+  },
+  'current-affairs': {
+    tag: 'DAILY PREPARATION HUB',
+    title: 'Daily Current Affairs, Editorials & Quizzes',
+    subtitle: 'Stay exam-ready every single morning with curated news analysis from The Hindu, Indian Express, PIB & Lokrajya.',
+    heroImg: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1400&q=80',
+    overview: {
+      heading: '360-Degree Current Affairs Linking for Prelims & Mains',
+      image: 'https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80',
+      paragraphs: [
+        'Modern UPSC and MPSC question papers test conceptual static topics through current developments. Our Current Affairs Research Team filters 6+ national and Marathi newspapers every morning so you save 2 hours daily.',
+        'Each daily capsule pairs background static theory with Prelims MCQ traps and a 150-word Mains practice question.'
+      ],
+      highlights: [
+        'Daily 8:00 AM PDF Capsule covering The Hindu, Indian Express, PIB & Loksatta',
+        '5 Prelims UPSC-standard MCQs & 2 Mains Descriptive Questions uploaded daily',
+        'Dedicated Maharashtra State Cabinet, GR & Lokrajya digest for MPSC',
+        'Sunday YouTube Live Current Affairs Marathon with downloadable slides'
+      ]
+    },
+    cards: [
+      {
+        badge: 'DAILY 8:00 AM',
+        img: 'https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=700&q=80',
+        heading: 'Daily Prelims & Mains News Analysis (DNA)',
+        body: '5 high-probability Prelims MCQs and 2 Mains Descriptive Questions with model structures uploaded daily.',
+        bullets: ['Static + Dynamic Syllabus Tagging', 'PIB & Sansad TV Policy Briefs', 'Downloadable Daily PDF Capsule'],
+        meta: 'GS-I, GS-II, GS-III & GS-IV'
+      },
+      {
+        badge: 'MAHARASHTRA SPECIAL',
+        img: 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=80',
+        heading: 'Loksatta, Sakal & Lokrajya State Digest',
+        body: 'Dedicated Maharashtra government schemes, economic survey highlights, and state cabinet decisions for MPSC aspirants.',
+        bullets: ['Maharashtra Budget & Schemes', 'District-Wise Development News', 'Bilingual Marathi & English Notes'],
+        meta: 'Marathi & English'
+      },
+      {
+        badge: 'WEEKLY VIDEO',
+        img: 'https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=700&q=80',
+        heading: 'Sunday Current Affairs Marathon on YouTube',
+        body: 'Weekly live revision session with our Current Affairs Research Team covering the entire week in 90 minutes.',
+        bullets: ['Weekly MCQ Rapid-Fire Quiz', 'Editorial Mind-Map Walkthrough', 'Live Doubt Solving in Chat'],
+        meta: 'Free on SETU IAS YouTube'
+      }
+    ],
+    tableTitle: 'Today’s Current Affairs Highlights',
+    tableHeaders: ['Topic', 'GS Paper', 'Source', 'Revision Note'],
+    tableRows: [
+      ['India’s National Green Hydrogen Mission', 'GS-III Environment & Energy', 'PIB / The Hindu', 'Download Capsule PDF'],
+      ['Article 50 & Separation of Powers', 'GS-II Indian Polity', 'Indian Express', 'Watch EP-05 Video'],
+      ['Maharashtra Industrial Corridor Expansion', 'MPSC GS Economy', 'Lokrajya / Economic Survey', 'Included in Weekly Test']
+    ],
+    faqs: [
+      { q: 'Do I still need to read newspapers if I follow SETU IAS Daily Current Affairs?', a: 'Reading one newspaper for 30 minutes improves language flow, while our Daily Capsule ensures you never miss an exam-relevant PIB release or editorial angle.' }
+    ]
+  },
+  'admissions': {
+    tag: 'ADMISSIONS 2026-27 OPEN',
+    title: 'Admissions: Online, Hybrid & Offline Batches',
+    subtitle: 'Choose the learning mode that fits your schedule — Pune Classroom, Live Online, or Hybrid Mentorship.',
+    heroImg: 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1400&q=80',
+    overview: {
+      heading: 'Flexible Learning Modes with Identical Faculty, Printed Books & Mentorship',
+      image: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80',
+      paragraphs: [
+        'Whether you are a full-time aspirant in Pune, a college undergraduate, or a working professional preparing from home, SETU IAS offers structured Offline, Live Online, and Hybrid batches in English, Marathi, and Hindi.',
+        'Every enrolled student receives the full printed study kit, access to the online test portal, 10-day Mains copy evaluation, and 1-on-1 mentor allocation from day one.'
+      ],
+      highlights: [
+        'Easy monthly installment options & merit-cum-means scholarship discounts',
+        'Free 3-day demo classes before finalizing admission',
+        'Full printed book set couriered free to Online & Hybrid students',
+        'Dedicated counsellor support on +91 9699689749 for batch selection'
+      ]
+    },
+    cards: [
+      {
+        badge: 'ONLINE BATCHES',
+        img: 'https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?auto=format&fit=crop&w=700&q=80',
+        heading: 'Online UPSC & MPSC GS (Marathi & English)',
+        body: 'Live interactive classes with two-way doubt solving, unlimited recorded backup, digital PDFs, and online test portal.',
+        bullets: ['Live Interactive Studio Stream', 'Couriered Printed Book Kit', 'Online Mains Copy Upload & Eval'],
+        meta: 'Study from Anywhere'
+      },
+      {
+        badge: 'OFFLINE + ONLINE (HYBRID)',
+        img: 'https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=700&q=80',
+        heading: 'UPSC/MPSC Optional & 3-Year Integrated',
+        body: 'Attend offline classes at Pune campus or switch seamlessly to live online mode whenever needed.',
+        bullets: ['Pune Classroom + App Access', 'College-Friendly Evening/Weekend Slots', '1-on-1 Personal Mentor Assigned'],
+        meta: 'Maximum Flexibility'
+      },
+      {
+        badge: 'OFFLINE BATCHES (PUNE)',
+        img: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=80',
+        heading: 'UPSC GS, MPSC GS & Combine (Gr. B & C)',
+        body
