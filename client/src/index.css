@@ -967,3 +967,15 @@ body {
   }
   .admin-grid { grid-template-columns: 1fr !important; }
 }
+/* ===== BLUR THEME - BLUE KADHLA, GLASS NAHI ===== */
+.hero-section { background: #111111 !important; }
+.hero-bg-slide {
+  animation: none !important;
+  animation-delay: 0s !important;
+  filter: blur(8px) !important;
+  transform: scale(1.1) !important;
+  transition: opacity 1s ease-in-out !important;
+}
+.hero-overlay { background: rgba(0,0,0,0.45) !important; }
+.speed-lines { display: none !important; }
+.hero-quick-img img { transition: opacity 0.5s ease-in-out !important; }
