@@ -1032,3 +1032,41 @@ body {
     width: 100% !important;
   }
 }
+/* ===== FULL MOBILE OPTIMIZE ===== */
+@media (max-width: 768px) {
+  html, body { overflow-x: hidden !important; width: 100% !important; }
+  img, iframe, video { max-width: 100% !important; }
+  .section-wrap { padding: 36px 14px !important; }
+  .section-header h2 { font-size: 1.55rem !important; line-height: 1.3 !important; }
+  .hero-section { padding: 26px 14px !important; min-height: auto !important; }
+  .hero-title { font-size: 1.85rem !important; }
+  .hero-subtitle { font-size: 0.92rem !important; }
+  .hero-container, .whats-new-grid, .yt-showcase-grid,
+  .subpage-overview-grid, .admin-grid { grid-template-columns: 1fr !important; }
+  .batches-grid, .toppers-grid, .campus-gallery-grid,
+  .faq-grid { grid-template-columns: 1fr !important; }
+  .subpage-hero { padding: 40px 16px !important; }
+  .subpage-hero-inner h1 { font-size: 1.8rem !important; line-height: 1.25 !important; }
+  .subpage-hero-inner p { font-size: 0.95rem !important; }
+  .whats-new-box { padding: 14px !important; }
+  .clean-video-card { gap: 10px !important; padding: 10px !important; }
+  .video-thumb { width: 88px !important; height: 58px !important; flex-shrink: 0 !important; }
+  .table-wrap { overflow-x: auto !important; -webkit-overflow-scrolling: touch !important; }
+  .schedule-table { min-width: 560px !important; }
+  .subpage-cta-box { flex-direction: column !important; text-align: center !important; padding: 24px 16px !important; }
+  .motivation-content blockquote { font-size: 1.3rem !important; }
+  .footer { padding: 36px 16px 110px 16px !important; }
+  .footer-grid { grid-template-columns: 1fr !important; gap: 24px !important; }
+  .modal-backdrop { padding: 12px !important; }
+  .modal-box { max-height: 92vh !important; overflow-y: auto !important; }
+  .floating-contact {
+    left: 10px !important; right: 10px !important; bottom: 10px !important;
+    flex-direction: row !important; gap: 8px !important;
+  }
+  .float-btn {
+    flex: 1 !important; min-width: 0 !important;
+    justify-content: center !important; font-size: 11px !important;
+    padding: 11px 4px !important; white-space: nowrap !important;
+    overflow: hidden !important;
+  }
+}
