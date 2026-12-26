@@ -979,3 +979,21 @@ body {
 .hero-overlay { background: rgba(0,0,0,0.45) !important; }
 .speed-lines { display: none !important; }
 .hero-quick-img img { transition: opacity 0.5s ease-in-out !important; }
+/* Latest YouTube Lectures - fakta hatane scroll */
+.whats-new-grid > div:nth-child(2) .whats-new-box {
+  max-height: 420px !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  padding-right: 8px !important;
+  -webkit-overflow-scrolling: touch !important;
+}
+.whats-new-grid > div:nth-child(2) .whats-new-box > * {
+  flex-shrink: 0 !important;
+}
+.whats-new-grid > div:nth-child(2) .whats-new-box::-webkit-scrollbar {
+  width: 6px;
+}
+.whats-new-grid > div:nth-child(2) .whats-new-box::-webkit-scrollbar-thumb {
+  background: #991B1B;
+  border-radius: 999px;
+}
