@@ -1070,3 +1070,25 @@ body {
     overflow: hidden !important;
   }
 }
+/* Language menu chya side la - FINAL */
+@media (max-width: 1140px) {
+  .navbar .nav-container .nav-actions {
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    margin-left: auto !important;
+  }
+  .navbar .nav-container .nav-actions .lang-switcher {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+  }
+  .navbar .nav-actions .lang-btn {
+    display: block !important;
+    padding: 5px 7px !important;
+    font-size: 12px !important;
+  }
+  .navbar .nav-actions .btn-get-started {
+    display: none !important;
+  }
+}
