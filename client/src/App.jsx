@@ -102,7 +102,7 @@ function AppContent() {
       console.warn('Backend offline; showing confirmation anyway.');
     }
 
-    alert(`Thank you ${payload.name}! Your appointment for ${payload.course} (${payload.medium}) is confirmed. Our counsellor (+91 9699689749) will contact you shortly.`);
+    alert(`Thank you ${payload.name}! Your appointment for ${payload.course} (${payload.medium}) is confirmed. Our counsellor (+91 9404982490) will contact you shortly.`);
     e.target.reset();
     setModalOpen(false);
   };
@@ -151,18 +151,18 @@ function AppContent() {
 
       <Footer onOpenEnroll={openModalWithCourse} />
 
-      {/* Floating WhatsApp & Call Buttons (+91 9699689749) */}
+      {/* Floating WhatsApp & Call Buttons (+91 9404982490) */}
       <div className="floating-contact">
         <a
-          href="https://wa.me/919699689749?text=Hello%20SETU%20IAS,%20I%20want%20details%20about%20UPSC/MPSC%20admissions."
+          href="https://wa.me/919404982490?text=Hello%20SETU%20IAS,%20I%20want%20details%20about%20UPSC/MPSC%20admissions."
           target="_blank"
           rel="noreferrer"
           className="float-btn float-whatsapp"
         >
-          <MessageCircle size={18} /> WhatsApp: 9699689749
+          <MessageCircle size={18} /> WhatsApp: 9404982490
         </a>
-        <a href="tel:+919699689749" className="float-btn float-call">
-          <Phone size={18} /> Call: +91 9699689749
+        <a href="tel:+919404982490" className="float-btn float-call">
+          <Phone size={18} /> Call: +91 9404982490
         </a>
       </div>
 
@@ -177,7 +177,7 @@ function AppContent() {
               </span>
               <h3 style={{ marginTop: '8px', fontSize: '1.35rem' }}>Guidance &amp; Mock Interview Programme 2026</h3>
               <p style={{ fontSize: '0.84rem', color: '#E2E8F0', marginTop: '4px' }}>
-                Multiple Mock Sessions • DAF Analysis • Interaction with Officers &amp; Experts • Helpline: +91 9699689749
+                Multiple Mock Sessions • DAF Analysis • Interaction with Officers &amp; Experts • Helpline: +91 9404982490
               </p>
             </div>
             <div className="modal-body">
