@@ -45,7 +45,7 @@ export default function Footer({ onOpenEnroll }) {
 
         <div>
           <h4>Campus &amp; Counselling</h4>
-          <p style={{ fontSize: '0.88rem', marginBottom: '10px' }}>
+          <p style={{ fontSize: '0.88rem', marginBottom: '10px', lineHeight: 1.6 }}>
             📍{' '}
             <a
               href="https://share.google/BDigdJlwzZxx9dlUI"
@@ -53,7 +53,7 @@ export default function Footer({ onOpenEnroll }) {
               rel="noopener noreferrer"
               style={{ color: 'inherit', textDecoration: 'underline' }}
             >
-              Sadashiv Peth / FC Road Academic Hub, Pune, Maharashtra
+              4th Floor, Gurukrupa Complex, Dnyaneshwar Paduka Chowk, The Unique Academy, S.No. 1179, Chh, Shivajinagar, Pune, Maharashtra 411005
             </a>
           </p>
           <p style={{ fontSize: '0.88rem', marginBottom: '10px' }}>
@@ -78,7 +78,6 @@ export default function Footer({ onOpenEnroll }) {
         <p>© 2026 SETU IAS Academy. All Rights Reserved.</p>
         <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
           <span>Empowering Future Civil Servants of India 🇮🇳</span>
-          {/* Hidden Admin Portal Icon Only (No Text Name) */}
           <Link
             to="/owner-console"
             aria-label="Console"
