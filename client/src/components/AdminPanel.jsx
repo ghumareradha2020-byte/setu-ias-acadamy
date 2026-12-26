@@ -59,10 +59,11 @@ export default function AdminPanel({ portalData, onRefreshPortal }) {
   const handleForgotSubmit = (e) => {
     e.preventDefault();
     setError('');
-    if (recoveryId.trim().toLowerCase() === 'setuowner' || recoveryId.trim() === '9699689749' || recoveryId.trim().includes('@')) {
-      setStatusMsg('Recovery verified for Admin ID "setuowner". Active Master Password: SetuAdmin@9699 (You can also contact Helpline: +91 9699689749).');
+    const cleaned = recoveryId.trim().toLowerCase();
+    if (cleaned === 'setuowner' || cleaned === '9404982490' || cleaned === '+919404982490' || cleaned.includes('@')) {
+      setStatusMsg('Recovery verified for Admin ID "setuowner". Active Master Password: SetuAdmin@9699 (You can also contact Helpline: +91 9404982490).');
     } else {
-      setError('Enter Admin Username (setuowner), registered helpline (9699689749), or official email.');
+      setError('Enter Admin Username (setuowner), registered helpline (9404982490), or official email.');
     }
   };
 
@@ -251,7 +252,7 @@ export default function AdminPanel({ portalData, onRefreshPortal }) {
                 className="admin-inp"
                 value={recoveryId}
                 onChange={(e) => setRecoveryId(e.target.value)}
-                placeholder="Enter setuowner or 9699689749"
+                placeholder="Enter setuowner or 9404982490"
                 required
               />
               <button type="submit" className="btn-enroll" style={{ width: '100%', justifyContent: 'center', padding: '12px' }}>
