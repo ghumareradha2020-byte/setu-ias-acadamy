@@ -997,3 +997,38 @@ body {
   background: #991B1B;
   border-radius: 999px;
 }
+/* FINAL Mobile Navbar - Logo left, Menu right, ekach line */
+@media (max-width: 1140px) {
+  .nav-container {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    padding: 10px 14px !important;
+  }
+  .brand-logo {
+    padding-right: 0 !important;
+    min-width: 0 !important;
+  }
+  .nav-actions {
+    width: auto !important;
+    margin-left: auto !important;
+    flex-shrink: 0 !important;
+  }
+  .lang-switcher,
+  .btn-get-started {
+    display: none !important;
+  }
+  .mobile-menu-toggle {
+    position: static !important;
+    display: inline-flex !important;
+    width: 42px !important;
+    height: 42px !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+  .mobile-nav-drawer {
+    width: 100% !important;
+  }
+}
