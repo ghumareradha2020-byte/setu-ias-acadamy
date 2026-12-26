@@ -1,3 +1,13 @@
+export const SETU_CONTACT = {
+  phone: '9404982490',
+  phoneFormatted: '+91 9404982490',
+  phoneHref: 'tel:+919404982490',
+  email: 'YOUR_EMAIL@example.com', // replace with your SETU IAS mail ID
+  emailHref: 'mailto:YOUR_EMAIL@example.com',
+  locationUrl: 'https://share.google/BDigdJlwzZxx9dlUI',
+  locationLabel: 'SETU IAS Academy Location (Pune)',
+};
+
 export const FALLBACK_PORTAL_DATA = {
   announcements: [
     {
@@ -96,7 +106,7 @@ export const PAGE_CONTENT = {
     cards: [
       {
         badge: 'FOUNDER & DIRECTOR',
-       img: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80',
+        img: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80',
         heading: 'Prof. Shantaram Deshmukh (18+ Years UPSC/MPSC Mentor)',
         body: 'Dedicated his life to democratizing civil services preparation for rural and semi-urban students of Maharashtra. Mentored 1000+ IAS, IPS, Dy. Collector, and PSI officers.',
         bullets: ['Indian Polity & Constitutional Law Specialist', 'GS-IV Ethics & Case Study Mentor', 'Mock Interview Panel Chair'],
@@ -216,7 +226,7 @@ export const PAGE_CONTENT = {
         heading: 'Sadashiv Peth / FC Road Academic Hub, Pune',
         body: 'Flagship offline classrooms, 24x7 air-conditioned Abhyasika (Reading Library), Book House, and Personal Mentorship Cabins.',
         bullets: ['Smart Digital Classrooms', '24x7 Reading Library', 'Direct Founder Mentorship'],
-        meta: 'Helpline: +91 9699689749'
+        meta: 'Helpline: +91 9404982490'
       },
       {
         badge: 'VIDARBHA CENTRE',
@@ -238,13 +248,13 @@ export const PAGE_CONTENT = {
     tableTitle: 'Branch Timings & Facilities',
     tableHeaders: ['Centre Location', 'Facilities Available', 'Office Hours', 'Contact'],
     tableRows: [
-      ['Pune Main Campus', 'Classrooms, Library, Book House, Counselling', '8:00 AM – 8:30 PM', '+91 9699689749'],
-      ['Amravati Centre', 'Test Series, Hybrid Batch, Mentorship', '9:00 AM – 7:00 PM', '+91 9699689749'],
-      ['Nashik Centre', 'MPSC & UPSC Foundation, Test Hall', '9:00 AM – 7:00 PM', '+91 9699689749'],
-      ['Live Online Portal', 'Pan-India Live + Recorded App Access', '24x7 Digital Access', '+91 9699689749']
+      ['Pune Main Campus', 'Classrooms, Library, Book House, Counselling', '8:00 AM – 8:30 PM', '+91 9404982490'],
+      ['Amravati Centre', 'Test Series, Hybrid Batch, Mentorship', '9:00 AM – 7:00 PM', '+91 9404982490'],
+      ['Nashik Centre', 'MPSC & UPSC Foundation, Test Hall', '9:00 AM – 7:00 PM', '+91 9404982490'],
+      ['Live Online Portal', 'Pan-India Live + Recorded App Access', '24x7 Digital Access', '+91 9404982490']
     ],
     faqs: [
-      { q: 'Can I visit the Pune campus for a free demo lecture and library tour?', a: 'Yes, walk-in counselling and demo sessions are open Monday to Saturday between 9:00 AM and 7:00 PM. Call +91 9699689749 to reserve a slot.' }
+      { q: 'Can I visit the Pune campus for a free demo lecture and library tour?', a: 'Yes, walk-in counselling and demo sessions are open Monday to Saturday between 9:00 AM and 7:00 PM. Call +91 9404982490 to reserve a slot.' }
     ]
   },
   'book-house': {
@@ -300,7 +310,7 @@ export const PAGE_CONTENT = {
       ['MPSC Combine Group B & C Express Kit', 'Marathi', '10 Pocket Revision Books', 'Pune Pickup / Speed Post']
     ],
     faqs: [
-      { q: 'Can non-classroom students order SETU IAS printed books by post?', a: 'Yes! Students anywhere in India can order the complete UPSC or MPSC printed book kit via WhatsApp (+91 9699689749) for doorstep courier delivery.' }
+      { q: 'Can non-classroom students order SETU IAS printed books by post?', a: 'Yes! Students anywhere in India can order the complete UPSC or MPSC printed book kit via WhatsApp (+91 9404982490) for doorstep courier delivery.' }
     ]
   },
   'faculty': {
@@ -488,7 +498,7 @@ export const PAGE_CONTENT = {
         'Easy monthly installment options & merit-cum-means scholarship discounts',
         'Free 3-day demo classes before finalizing admission',
         'Full printed book set couriered free to Online & Hybrid students',
-        'Dedicated counsellor support on +91 9699689749 for batch selection'
+        'Dedicated counsellor support on +91 9404982490 for batch selection'
       ]
     },
     cards: [
@@ -512,4 +522,8 @@ export const PAGE_CONTENT = {
         badge: 'OFFLINE BATCHES (PUNE)',
         img: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=80',
         heading: 'UPSC GS, MPSC GS & Combine (Gr. B & C)',
-        body
+        body: 'Full-time classroom mentorship in Pune with access to Abhyasika library and weekly answer evaluation.'
+      }
+    ]
+  }
+};
