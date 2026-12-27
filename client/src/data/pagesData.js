@@ -523,7 +523,80 @@ export const PAGE_CONTENT = {
         img: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=80',
         heading: 'UPSC GS, MPSC GS & Combine (Gr. B & C)',
         body: 'Full-time classroom mentorship in Pune with access to Abhyasika library and weekly answer evaluation.'
-      }
+           }
+    ],
+    tableTitle: 'Batch Modes',
+    tableHeaders: ['Mode', 'Medium', 'Best For'],
+    tableRows: [
+      ['Online', 'Marathi / English', 'Study from home'],
+      ['Hybrid', 'Marathi / English', 'College students'],
+      ['Offline Pune', 'Marathi / English', 'Full-time aspirants']
+    ],
+    faqs: [
+      { q: 'Demo class milto ka?', a: 'Ho, 3 divas free demo class milto. Call kara +91 9404982490.' }
     ]
+  },
+  'upsc-courses': {
+    tag: 'PROGRAMMES • UPSC', title: 'UPSC Courses',
+    subtitle: 'Prelims + Mains + Interview integrated preparation.',
+    heroImg: 'https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1400&q=80',
+    cards: [{ badge: 'UPSC GS', heading: 'UPSC GS Foundation Batch', body: 'Complete GS Prelims and Mains with test series and mentorship.', bullets: ['Daily answer writing', 'Current affairs', 'Mock tests'], meta: 'Online + Offline' }],
+    tableTitle: 'UPSC Batches', tableHeaders: ['Batch', 'Medium', 'Mode'],
+    tableRows: [['UPSC GS', 'English', 'Offline + Online'], ['UPSC GS', 'Marathi', 'Offline + Online']],
+    faqs: [{ q: 'Admission kasa ghyaycha?', a: 'Call kara +91 9404982490.' }]
+  },
+  'mpsc-courses': {
+    tag: 'PROGRAMMES • MPSC', title: 'MPSC Courses',
+    subtitle: 'MPSC Rajyaseva descriptive pattern preparation.',
+    heroImg: 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1400&q=80',
+    cards: [{ badge: 'MPSC GS', heading: 'MPSC Rajyaseva Batch', body: 'Maharashtra special GS with descriptive answer writing.', bullets: ['Marathi + English', 'State current affairs', 'Test series'], meta: 'Online + Offline' }],
+    tableTitle: 'MPSC Batches', tableHeaders: ['Batch', 'Medium', 'Mode'],
+    tableRows: [['MPSC GS', 'Marathi', 'Offline + Online'], ['MPSC GS', 'English', 'Offline + Online']],
+    faqs: [{ q: 'Admission kasa ghyaycha?', a: 'Call kara +91 9404982490.' }]
+  },
+  'mpsc-combine': {
+    tag: 'PROGRAMMES • COMBINE', title: 'MPSC Combine (Group B & C)',
+    subtitle: 'PSI, STI, ASO and Group C focused preparation.',
+    heroImg: 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1400&q=80',
+    cards: [{ badge: 'COMBINE', heading: 'Combine Group B & C Batch', body: 'Prelims + Mains with maths, reasoning and Marathi grammar.', bullets: ['Daily MCQ practice', 'PYQ solving', 'Mock tests'], meta: 'Online + Offline' }],
+    tableTitle: 'Combine Batches', tableHeaders: ['Batch', 'Medium', 'Mode'],
+    tableRows: [['Combine', 'Marathi', 'Offline + Online'], ['Combine', 'English', 'Offline + Online']],
+    faqs: [{ q: 'Admission kasa ghyaycha?', a: 'Call kara +91 9404982490.' }]
+  },
+  'recent-selections': {
+    tag: 'RESULTS', title: 'Recent Selections',
+    subtitle: 'Our selected students in UPSC and MPSC.',
+    heroImg: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1400&q=80',
+    cards: [{ badge: 'RESULTS', heading: '1000+ Selections', body: 'Selections across IAS, IPS, Dy. Collector, DySP and PSI.', bullets: ['UPSC selections', 'MPSC selections', 'Combine selections'], meta: 'SETU IAS Pune' }],
+    tableTitle: 'Selections', tableHeaders: ['Exam', 'Posts', 'Year'],
+    tableRows: [['UPSC', 'IAS / IPS / IFS', '2026'], ['MPSC', 'Dy. Collector / DySP', '2026']],
+    faqs: [{ q: 'Toppers che video kuthe ahet?', a: 'Toppers Talk page var bagha.' }]
+  },
+  'toppers-talk': {
+    tag: 'RESULTS', title: "Topper's Talk",
+    subtitle: 'Strategy and guidance directly from toppers.',
+    heroImg: 'https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=1400&q=80',
+    cards: [{ badge: 'TOPPERS', heading: 'Topper Strategy Sessions', body: 'Booklist, timetable and answer writing guidance from rankers.', bullets: ['Strategy sessions', 'Mock interviews', 'DAF guidance'], meta: 'Pune + Online' }],
+    tableTitle: 'Sessions', tableHeaders: ['Session', 'Topic', 'Mode'],
+    tableRows: [['Topper Talk', 'Strategy', 'Offline + Online'], ['Mock Interview', 'Personality Test', 'Offline']],
+    faqs: [{ q: 'Session la kasa join karaycha?', a: 'Call kara +91 9404982490.' }]
+  },
+  'test-series': {
+    tag: 'TEST SERIES', title: 'Test Series',
+    subtitle: 'Prelims MCQ and Mains descriptive test series.',
+    heroImg: 'https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1400&q=80',
+    cards: [{ badge: 'TESTS', heading: 'Prelims + Mains Test Series', body: 'Topic-wise and full syllabus tests with evaluation.', bullets: ['10-day copy evaluation', 'Rank analysis', 'Model answers'], meta: 'Online + Offline' }],
+    tableTitle: 'Test Plans', tableHeaders: ['Plan', 'Tests', 'Mode'],
+    tableRows: [['Prelims', '30 Tests', 'Online + Offline'], ['Mains', '16 Tests', 'Online + Offline']],
+    faqs: [{ q: 'Test series vegli gheta yete ka?', a: 'Ho. Call kara +91 9404982490.' }]
+  },
+  'contact': {
+    tag: 'CONTACT', title: 'Contact Us',
+    subtitle: 'SETU IAS Academy, Pune. Call or WhatsApp us.',
+    heroImg: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1400&q=80',
+    cards: [{ badge: 'HELPLINE', heading: 'Call / WhatsApp: +91 9404982490', body: 'Admission guidance sathi call kara kinva Pune campus la bhet dya.', bullets: ['Mon to Sat', '9 AM to 7 PM', 'Pune Campus'], meta: '+91 9404982490' }],
+    tableTitle: 'Contact Details', tableHeaders: ['Type', 'Details', 'Time'],
+    tableRows: [['Phone', '+91 9404982490', '9 AM - 7 PM'], ['WhatsApp', '9404982490', '9 AM - 7 PM']],
+    faqs: [{ q: 'Campus kuthe ahe?', a: 'Pune madhe ahe. Location sathi call kara +91 9404982490.' }]
   }
 };
