@@ -597,13 +597,13 @@ export const PAGE_CONTENT = {
     tableRows: [['Prelims', '30 Tests', 'Online + Offline'], ['Mains', '16 Tests', 'Online + Offline']],
     faqs: [{ q: 'Test series vegli gheta yete ka?', a: 'Ho. Call kara +91 9370494134.' }]
   },
-  'contact': {
+    'contact': {
     tag: 'CONTACT', title: 'Contact Us',
-    subtitle: 'SETU IAS Academy, Pune. Call or WhatsApp us.',
+    subtitle: 'SETU IAS Academy, Pune. Call, WhatsApp or Email us.',
     heroImg: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1400&q=80',
-    cards: [{ badge: 'HELPLINE', heading: 'Call / WhatsApp: +91 9370494134', body: 'Admission guidance sathi call kara kinva Pune campus la bhet dya.', bullets: ['Mon to Sat', '9 AM to 7 PM', 'Pune Campus'], meta: '+91 9370494134' }],
+    cards: [{ badge: 'HELPLINE', heading: 'Call / WhatsApp: +91 93704 94134', body: 'Admission guidance sathi call kara, email kara Setuias19@gmail.com kinva Pune campus la bhet dya.', bullets: ['Mon to Sat', '9 AM to 7 PM', 'Pune Campus'], meta: 'Setuias19@gmail.com' }],
     tableTitle: 'Contact Details', tableHeaders: ['Type', 'Details', 'Time'],
-    tableRows: [['Phone', '+91 9370494134', '9 AM - 7 PM'], ['WhatsApp', '9370494134', '9 AM - 7 PM']],
-    faqs: [{ q: 'Campus kuthe ahe?', a: 'Pune madhe ahe. Location sathi call kara +91 9370494134.' }]
+    tableRows: [['Phone', '+91 93704 94134', '9 AM - 7 PM'], ['WhatsApp', '9370494134', '9 AM - 7 PM'], ['Email', 'Setuias19@gmail.com', 'Anytime']],
+    faqs: [{ q: 'Campus kuthe ahe?', a: 'Pune madhe ahe. Location sathi call kara +91 93704 94134 kinva email kara Setuias19@gmail.com.' }]
   }
 };
