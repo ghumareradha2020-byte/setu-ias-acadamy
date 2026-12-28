@@ -102,7 +102,7 @@ function AppContent() {
       console.warn('Backend offline; showing confirmation anyway.');
     }
 
-    alert(`Thank you ${payload.name}! Your appointment for ${payload.course} (${payload.medium}) is confirmed. Our counsellor (+91 9404982490) will contact you shortly.`);
+    alert(`Thank you ${payload.name}! Your appointment for ${payload.course} (${payload.medium}) is confirmed. Our counsellor (+91 9370494134) will contact you shortly.`);
     e.target.reset();
     setModalOpen(false);
   };
@@ -159,10 +159,10 @@ function AppContent() {
           rel="noreferrer"
           className="float-btn float-whatsapp"
         >
-          <MessageCircle size={18} /> WhatsApp: 9404982490
+          <MessageCircle size={18} /> WhatsApp: 9370494134
         </a>
-        <a href="tel:+919404982490" className="float-btn float-call">
-          <Phone size={18} /> Call: +91 9404982490
+        <a href="tel:+919370494134" className="float-btn float-call">
+          <Phone size={18} /> Call: +91 9370494134
         </a>
       </div>
 
