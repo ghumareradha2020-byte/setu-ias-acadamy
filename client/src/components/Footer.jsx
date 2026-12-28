@@ -16,7 +16,7 @@ export default function Footer({ onOpenEnroll }) {
           <p style={{ color: '#FCD34D', fontWeight: 800, fontSize: '1rem' }}>
             📞 Direct Helpline:{' '}
             <a href="tel:+919370494134" style={{ color: 'inherit', textDecoration: 'none' }}>
-              +91 93704 94134
+              +91 9370494134
             </a>
           </p>
           <p style={{ color: '#FCD34D', fontWeight: 800, fontSize: '1rem', marginTop: '8px' }}>
@@ -66,7 +66,7 @@ export default function Footer({ onOpenEnroll }) {
             📱 Call / WhatsApp:{' '}
             <strong>
               <a href="tel:+919370494134" style={{ color: 'inherit', textDecoration: 'none' }}>
-                +91 93704 94134
+                +91 9370494134
               </a>
             </strong>
           </p>
