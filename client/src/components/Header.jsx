@@ -21,15 +21,15 @@ export default function Header({ lang, setLang, onOpenEnroll }) {
           <div className="marquee-track">
             <span>
               Expert Faculty • Live &amp; Recorded Classes • Comprehensive Study Material Included • Call/WhatsApp:{' '}
-              <a href="tel:+919404982490" style={{ color: 'inherit', textDecoration: 'none', fontWeight: 700 }}>
-                +91 9404982490
+              <a href="tel:+919370494134" style={{ color: 'inherit', textDecoration: 'none', fontWeight: 700 }}>
+                +91 9370494134
               </a>
             </span>
             &nbsp;&nbsp;&nbsp;★&nbsp;&nbsp;&nbsp;
             <span>
               Enroll Today — New Online &amp; Offline Batch Starting Soon. Limited Seats Available! • Helpline:{' '}
-              <a href="tel:+919404982490" style={{ color: 'inherit', textDecoration: 'none', fontWeight: 700 }}>
-                +91 9404982490
+              <a href="tel:+919370494134" style={{ color: 'inherit', textDecoration: 'none', fontWeight: 700 }}>
+                +91 9370494134
               </a>
             </span>
           </div>
