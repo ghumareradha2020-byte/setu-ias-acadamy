@@ -1,9 +1,9 @@
 export const SETU_CONTACT = {
-  phone: '9404982490',
-  phoneFormatted: '+91 9404982490',
-  phoneHref: 'tel:+919404982490',
-  email: 'YOUR_EMAIL@example.com', // replace with your SETU IAS mail ID
-  emailHref: 'mailto:YOUR_EMAIL@example.com',
+  phone: '9370494134',
+  phoneFormatted: '+91 93704 94134',
+  phoneHref: 'tel:+919370494134',
+  email: 'Setuias19@gmail.com',
+  emailHref: 'mailto:Setuias19@gmail.com',
   locationUrl: 'https://share.google/BDigdJlwzZxx9dlUI',
   locationLabel: 'SETU IAS Academy Location (Pune)',
 };
@@ -84,62 +84,69 @@ export const FALLBACK_PORTAL_DATA = {
 };
 
 export const PAGE_CONTENT = {
-  'our-founders': {
-    tag: 'ABOUT SETU IAS • LEADERSHIP',
-    title: 'Our Founders & Academic Visionaries',
-    subtitle: 'Guiding thousands of aspirants across Maharashtra with integrity, discipline, and personal mentorship.',
+    'our-founders': {
+    tag: 'ABOUT SETU IAS',
+    title: 'Bridging the Gap Between Aspirants and Success',
+    subtitle: 'SETU IAS – Guidance by Sumit Sir. Learn with clarity. Prepare with direction. Achieve with confidence.',
     heroImg: 'https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1400&q=80',
     overview: {
-      heading: 'Building a Bridge (सेतू) Between Rural Talent & Civil Services',
+      heading: 'About SETU IAS',
       image: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80',
       paragraphs: [
-        'SETU IAS Academy was founded in Pune with a clear social and academic mission: to make high-quality UPSC Civil Services and MPSC Rajyaseva guidance accessible, structured, and affordable for every dedicated student in Maharashtra.',
-        'Our founders recognized that students from semi-urban and rural backgrounds often struggle not due to lack of hard work, but due to fragmented booklists, lack of Mains answer evaluation, and absence of personal mentorship. SETU IAS bridges that gap step by step.'
+        'SETU IAS is an initiative dedicated to guiding and empowering aspirants preparing for the Union Public Service Commission (UPSC) Civil Services Examination and Maharashtra Public Service Commission (MPSC) examinations.',
+        'The word SETU represents a bridge – a bridge between dreams and achievements, knowledge and understanding, and preparation and success.',
+        'At SETU IAS, we believe that cracking competitive examinations requires more than just studying books. It demands conceptual clarity, analytical thinking, consistent practice, effective answer writing, and the right mentorship.',
+        'Our mission is to make quality guidance accessible to serious aspirants through structured learning, innovative teaching methodologies, comprehensive study material, and personalised mentorship.',
+        'Our Vision: To create a learning ecosystem where aspirants receive the right knowledge, direction, mentorship, and academic resources to achieve their civil services aspirations.',
+        'Our Mission: To make UPSC and MPSC preparation more systematic, conceptual, accessible, and result-oriented.',
+        'SETU IAS – Your Bridge to Civil Services Success.'
       ],
       highlights: [
-        '18+ years of combined classroom teaching & Mains copy evaluation experience',
-        '1000+ successful selections across IAS, IPS, IFS, Deputy Collector, DySP & PSI cadres',
-        'Dedicated bilingual research wing producing high-yield Marathi & English notes',
-        'Direct weekly open-house mentorship sessions with founders in Pune & online'
+        'Conceptual Learning: Building strong fundamentals through simplified and comprehensive explanations',
+        'Integrated Preparation: Connecting static subjects, current affairs, and interdisciplinary topics',
+        'Examination Orientation: Understanding UPSC and MPSC question patterns through PYQs',
+        'Answer Writing: Developing analytical, structured, and multidimensional answers',
+        'Continuous Assessment: Strengthening preparation through tests, evaluation, revision, and mentorship'
       ]
     },
     cards: [
       {
-        badge: 'FOUNDER & DIRECTOR',
+        badge: 'FOUNDER & EDUCATOR – SETU IAS',
         img: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80',
-        heading: 'Prof. Shantaram Deshmukh (18+ Years UPSC/MPSC Mentor)',
-        body: 'Dedicated his life to democratizing civil services preparation for rural and semi-urban students of Maharashtra. Mentored 1000+ IAS, IPS, Dy. Collector, and PSI officers.',
-        bullets: ['Indian Polity & Constitutional Law Specialist', 'GS-IV Ethics & Case Study Mentor', 'Mock Interview Panel Chair'],
-        meta: 'Polity, Governance & Ethics Specialist'
+        heading: 'Sumit Konde',
+        body: 'Sumit Konde is a UPSC educator, mentor, and academic professional specialising in Geography, Geography Optional, Environment, Disaster Management, Agriculture, and contemporary issues relevant to competitive examinations. A law graduate from Bharati Vidyapeeth, Pune, he brings an interdisciplinary perspective combining geographical understanding, analytical reasoning, and contemporary developments.',
+        bullets: ['Conceptual understanding rather than rote memorisation', 'Linking static subjects with contemporary developments', 'Map-based and diagram-oriented learning', 'Analytical thinking and multidimensional understanding', 'UPSC-oriented answer writing and presentation', 'Previous Year Questions (PYQs) and examination-focused preparation'],
+        meta: 'Geography, Environment & Disaster Management'
       },
       {
-        badge: 'CO-FOUNDER & ACADEMIC HEAD',
+        badge: 'AUTHOR – GEOGRAPHY OPTIONAL',
         img: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=700&q=80',
-        heading: 'Dr. Madhuri Kulkarni (Curriculum & Research Dean)',
-        body: 'Leads the SETU IAS Editorial & Test Series Research Wing. Designed bilingual study frameworks aligned with the latest descriptive UPSC and MPSC syllabus.',
-        bullets: ['Indian Economy & Union Budget Expert', 'Mains Essay & Answer Structure Architect', 'Head of 10-Day Copy Evaluation Desk'],
-        meta: 'Economy, Essay & Answer Evaluation Head'
+        heading: 'Geography Optional PYQ with Model Answers',
+        body: 'A focused resource for understanding the UPSC Geography Optional examination through Previous Year Questions and model answers. It helps aspirants understand question demands, structure their responses, and develop an effective approach to answer presentation.',
+        bullets: ['PYQ based preparation', 'Model answers', 'Answer presentation guidance'],
+        meta: 'By Sumit Konde'
       },
       {
-        badge: 'OUR CORE PHILOSOPHY',
+        badge: 'AUTHOR – ANSWER WRITING',
         img: 'https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=700&q=80',
-        heading: 'Bridging Effort with Right Direction (सेतू)',
-        body: 'Every aspirant has potential; what they need is structured mentorship, limited booklists, weekly test evaluation, and emotional resilience.',
-        bullets: ['NCERT to Advanced Integrated Pedagogy', 'Weekly Performance & Rank Analytics', 'Zero-Overcrowding Classroom Policy'],
-        meta: 'Pune Campus & Live Online Portal'
+        heading: 'Mastering Answer Writing',
+        body: 'A resource aimed at developing answer-writing skills, improving analytical presentation, and helping aspirants write structured, relevant, and examination-oriented answers. Through these publications, his objective is to bridge the gap between knowledge acquisition and effective presentation in the UPSC Mains examination.',
+        bullets: ['Structured answers', 'Analytical presentation', 'Examination-oriented writing'],
+        meta: 'By Sumit Konde'
       }
     ],
-    tableTitle: 'Leadership & Mentorship Milestones',
-    tableHeaders: ['Year', 'Milestone', 'Impact on Aspirants'],
+    tableTitle: 'Our Approach',
+    tableHeaders: ['Pillar', 'What It Means'],
     tableRows: [
-      ['2012', 'SETU IAS Foundation Laid in Pune', 'Started with 45 dedicated UPSC & MPSC students'],
-      ['2018', 'Bilingual Marathi-English Research Wing', 'Launched standardized Marathi & English GS notes'],
-      ['2023', 'Hybrid Live Digital Classroom Portal', 'Connected students across 36 districts of Maharashtra'],
-      ['2026', '1000+ Officer Selections Milestone', 'Top ranks in UPSC CSE, MPSC Rajyaseva & Combine']
+      ['Conceptual Learning', 'Building strong fundamentals through simplified and comprehensive explanations'],
+      ['Integrated Preparation', 'Connecting static subjects, current affairs, and interdisciplinary topics'],
+      ['Examination Orientation', 'Understanding UPSC and MPSC question patterns through PYQs'],
+      ['Answer Writing', 'Developing analytical, structured, and multidimensional answers'],
+      ['Continuous Assessment', 'Strengthening preparation through tests, evaluation, revision, and mentorship']
     ],
     faqs: [
-      { q: 'Can students interact directly with the founders for study planning?', a: 'Yes. Every enrolled student gets scheduled 1-on-1 mentorship slots in Pune or via Zoom with our founders and senior academic mentors.' },
-      { q: 'Does SETU IAS provide guidance for beginners starting after 12th or graduation?', a: 'Yes, we offer both a 3-Year Undergraduate Foundation Course and a 1-Year Intensive Integrated Batch starting from basic NCERTs.' }
+      { q: 'How can I contact SETU IAS?', a: 'Call / WhatsApp: +91 93704 94134, Email: Setuias19@gmail.com' },
+      { q: 'Who guides students at SETU IAS?', a: 'SETU IAS is guided by Sumit Konde, Founder & Educator, specialising in Geography and Geography Optional.' }
     ]
   },
   'why-choose-us': {
@@ -226,7 +233,7 @@ export const PAGE_CONTENT = {
         heading: 'Sadashiv Peth / FC Road Academic Hub, Pune',
         body: 'Flagship offline classrooms, 24x7 air-conditioned Abhyasika (Reading Library), Book House, and Personal Mentorship Cabins.',
         bullets: ['Smart Digital Classrooms', '24x7 Reading Library', 'Direct Founder Mentorship'],
-        meta: 'Helpline: +91 9404982490'
+        meta: 'Helpline: +919370494134'
       },
       {
         badge: 'VIDARBHA CENTRE',
@@ -248,13 +255,13 @@ export const PAGE_CONTENT = {
     tableTitle: 'Branch Timings & Facilities',
     tableHeaders: ['Centre Location', 'Facilities Available', 'Office Hours', 'Contact'],
     tableRows: [
-      ['Pune Main Campus', 'Classrooms, Library, Book House, Counselling', '8:00 AM – 8:30 PM', '+91 9404982490'],
-      ['Amravati Centre', 'Test Series, Hybrid Batch, Mentorship', '9:00 AM – 7:00 PM', '+91 9404982490'],
-      ['Nashik Centre', 'MPSC & UPSC Foundation, Test Hall', '9:00 AM – 7:00 PM', '+91 9404982490'],
-      ['Live Online Portal', 'Pan-India Live + Recorded App Access', '24x7 Digital Access', '+91 9404982490']
+      ['Pune Main Campus', 'Classrooms, Library, Book House, Counselling', '8:00 AM – 8:30 PM', '+91 9370494134'],
+      ['Amravati Centre', 'Test Series, Hybrid Batch, Mentorship', '9:00 AM – 7:00 PM', '+91 9370494134'],
+      ['Nashik Centre', 'MPSC & UPSC Foundation, Test Hall', '9:00 AM – 7:00 PM', '+91 9370494134'],
+      ['Live Online Portal', 'Pan-India Live + Recorded App Access', '24x7 Digital Access', '+919370494134']
     ],
     faqs: [
-      { q: 'Can I visit the Pune campus for a free demo lecture and library tour?', a: 'Yes, walk-in counselling and demo sessions are open Monday to Saturday between 9:00 AM and 7:00 PM. Call +91 9404982490 to reserve a slot.' }
+      { q: 'Can I visit the Pune campus for a free demo lecture and library tour?', a: 'Yes, walk-in counselling and demo sessions are open Monday to Saturday between 9:00 AM and 7:00 PM. Call +91 9370494134 to reserve a slot.' }
     ]
   },
   'book-house': {
@@ -310,7 +317,7 @@ export const PAGE_CONTENT = {
       ['MPSC Combine Group B & C Express Kit', 'Marathi', '10 Pocket Revision Books', 'Pune Pickup / Speed Post']
     ],
     faqs: [
-      { q: 'Can non-classroom students order SETU IAS printed books by post?', a: 'Yes! Students anywhere in India can order the complete UPSC or MPSC printed book kit via WhatsApp (+91 9404982490) for doorstep courier delivery.' }
+      { q: 'Can non-classroom students order SETU IAS printed books by post?', a: 'Yes! Students anywhere in India can order the complete UPSC or MPSC printed book kit via WhatsApp (+91 9370494134) for doorstep courier delivery.' }
     ]
   },
   'faculty': {
@@ -498,7 +505,7 @@ export const PAGE_CONTENT = {
         'Easy monthly installment options & merit-cum-means scholarship discounts',
         'Free 3-day demo classes before finalizing admission',
         'Full printed book set couriered free to Online & Hybrid students',
-        'Dedicated counsellor support on +91 9404982490 for batch selection'
+        'Dedicated counsellor support on +91 9370494134 for batch selection'
       ]
     },
     cards: [
@@ -533,7 +540,7 @@ export const PAGE_CONTENT = {
       ['Offline Pune', 'Marathi / English', 'Full-time aspirants']
     ],
     faqs: [
-      { q: 'Demo class milto ka?', a: 'Ho, 3 divas free demo class milto. Call kara +91 9404982490.' }
+      { q: 'Demo class milto ka?', a: 'Ho, 3 divas free demo class milto. Call kara +91 9370494134.' }
     ]
   },
   'upsc-courses': {
@@ -543,7 +550,7 @@ export const PAGE_CONTENT = {
     cards: [{ badge: 'UPSC GS', heading: 'UPSC GS Foundation Batch', body: 'Complete GS Prelims and Mains with test series and mentorship.', bullets: ['Daily answer writing', 'Current affairs', 'Mock tests'], meta: 'Online + Offline' }],
     tableTitle: 'UPSC Batches', tableHeaders: ['Batch', 'Medium', 'Mode'],
     tableRows: [['UPSC GS', 'English', 'Offline + Online'], ['UPSC GS', 'Marathi', 'Offline + Online']],
-    faqs: [{ q: 'Admission kasa ghyaycha?', a: 'Call kara +91 9404982490.' }]
+    faqs: [{ q: 'Admission kasa ghyaycha?', a: 'Call kara +91 9370494134.' }]
   },
   'mpsc-courses': {
     tag: 'PROGRAMMES • MPSC', title: 'MPSC Courses',
@@ -552,7 +559,7 @@ export const PAGE_CONTENT = {
     cards: [{ badge: 'MPSC GS', heading: 'MPSC Rajyaseva Batch', body: 'Maharashtra special GS with descriptive answer writing.', bullets: ['Marathi + English', 'State current affairs', 'Test series'], meta: 'Online + Offline' }],
     tableTitle: 'MPSC Batches', tableHeaders: ['Batch', 'Medium', 'Mode'],
     tableRows: [['MPSC GS', 'Marathi', 'Offline + Online'], ['MPSC GS', 'English', 'Offline + Online']],
-    faqs: [{ q: 'Admission kasa ghyaycha?', a: 'Call kara +91 9404982490.' }]
+    faqs: [{ q: 'Admission kasa ghyaycha?', a: 'Call kara +91 9370494134.' }]
   },
   'mpsc-combine': {
     tag: 'PROGRAMMES • COMBINE', title: 'MPSC Combine (Group B & C)',
@@ -561,7 +568,7 @@ export const PAGE_CONTENT = {
     cards: [{ badge: 'COMBINE', heading: 'Combine Group B & C Batch', body: 'Prelims + Mains with maths, reasoning and Marathi grammar.', bullets: ['Daily MCQ practice', 'PYQ solving', 'Mock tests'], meta: 'Online + Offline' }],
     tableTitle: 'Combine Batches', tableHeaders: ['Batch', 'Medium', 'Mode'],
     tableRows: [['Combine', 'Marathi', 'Offline + Online'], ['Combine', 'English', 'Offline + Online']],
-    faqs: [{ q: 'Admission kasa ghyaycha?', a: 'Call kara +91 9404982490.' }]
+    faqs: [{ q: 'Admission kasa ghyaycha?', a: 'Call kara +91 9370494134.' }]
   },
   'recent-selections': {
     tag: 'RESULTS', title: 'Recent Selections',
@@ -579,7 +586,7 @@ export const PAGE_CONTENT = {
     cards: [{ badge: 'TOPPERS', heading: 'Topper Strategy Sessions', body: 'Booklist, timetable and answer writing guidance from rankers.', bullets: ['Strategy sessions', 'Mock interviews', 'DAF guidance'], meta: 'Pune + Online' }],
     tableTitle: 'Sessions', tableHeaders: ['Session', 'Topic', 'Mode'],
     tableRows: [['Topper Talk', 'Strategy', 'Offline + Online'], ['Mock Interview', 'Personality Test', 'Offline']],
-    faqs: [{ q: 'Session la kasa join karaycha?', a: 'Call kara +91 9404982490.' }]
+    faqs: [{ q: 'Session la kasa join karaycha?', a: 'Call kara +91 9370494134.' }]
   },
   'test-series': {
     tag: 'TEST SERIES', title: 'Test Series',
@@ -588,15 +595,15 @@ export const PAGE_CONTENT = {
     cards: [{ badge: 'TESTS', heading: 'Prelims + Mains Test Series', body: 'Topic-wise and full syllabus tests with evaluation.', bullets: ['10-day copy evaluation', 'Rank analysis', 'Model answers'], meta: 'Online + Offline' }],
     tableTitle: 'Test Plans', tableHeaders: ['Plan', 'Tests', 'Mode'],
     tableRows: [['Prelims', '30 Tests', 'Online + Offline'], ['Mains', '16 Tests', 'Online + Offline']],
-    faqs: [{ q: 'Test series vegli gheta yete ka?', a: 'Ho. Call kara +91 9404982490.' }]
+    faqs: [{ q: 'Test series vegli gheta yete ka?', a: 'Ho. Call kara +91 9370494134.' }]
   },
   'contact': {
     tag: 'CONTACT', title: 'Contact Us',
     subtitle: 'SETU IAS Academy, Pune. Call or WhatsApp us.',
     heroImg: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1400&q=80',
-    cards: [{ badge: 'HELPLINE', heading: 'Call / WhatsApp: +91 9404982490', body: 'Admission guidance sathi call kara kinva Pune campus la bhet dya.', bullets: ['Mon to Sat', '9 AM to 7 PM', 'Pune Campus'], meta: '+91 9404982490' }],
+    cards: [{ badge: 'HELPLINE', heading: 'Call / WhatsApp: +91 9370494134', body: 'Admission guidance sathi call kara kinva Pune campus la bhet dya.', bullets: ['Mon to Sat', '9 AM to 7 PM', 'Pune Campus'], meta: '+91 9370494134' }],
     tableTitle: 'Contact Details', tableHeaders: ['Type', 'Details', 'Time'],
-    tableRows: [['Phone', '+91 9404982490', '9 AM - 7 PM'], ['WhatsApp', '9404982490', '9 AM - 7 PM']],
-    faqs: [{ q: 'Campus kuthe ahe?', a: 'Pune madhe ahe. Location sathi call kara +91 9404982490.' }]
+    tableRows: [['Phone', '+91 9370494134', '9 AM - 7 PM'], ['WhatsApp', '9370494134', '9 AM - 7 PM']],
+    faqs: [{ q: 'Campus kuthe ahe?', a: 'Pune madhe ahe. Location sathi call kara +91 9370494134.' }]
   }
 };
