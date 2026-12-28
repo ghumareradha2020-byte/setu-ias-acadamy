@@ -1,6 +1,6 @@
 export const SETU_CONTACT = {
   phone: '9370494134',
-  phoneFormatted: '+91 93704 94134',
+  phoneFormatted: '+91 9370494134',
   phoneHref: 'tel:+919370494134',
   email: 'Setuias19@gmail.com',
   emailHref: 'mailto:Setuias19@gmail.com',
