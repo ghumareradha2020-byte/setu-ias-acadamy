@@ -15,8 +15,14 @@ export default function Footer({ onOpenEnroll }) {
           </p>
           <p style={{ color: '#FCD34D', fontWeight: 800, fontSize: '1rem' }}>
             📞 Direct Helpline:{' '}
-            <a href="tel:+919404982490" style={{ color: 'inherit', textDecoration: 'none' }}>
-              +91 9404982490
+            <a href="tel:+919370494134" style={{ color: 'inherit', textDecoration: 'none' }}>
+              +91 93704 94134
+            </a>
+          </p>
+          <p style={{ color: '#FCD34D', fontWeight: 800, fontSize: '1rem', marginTop: '8px' }}>
+            ✉️{' '}
+            <a href="mailto:Setuias19@gmail.com" style={{ color: 'inherit', textDecoration: 'none' }}>
+              Setuias19@gmail.com
             </a>
           </p>
         </div>
@@ -59,15 +65,15 @@ export default function Footer({ onOpenEnroll }) {
           <p style={{ fontSize: '0.88rem', marginBottom: '10px' }}>
             📱 Call / WhatsApp:{' '}
             <strong>
-              <a href="tel:+919404982490" style={{ color: 'inherit', textDecoration: 'none' }}>
-                +91 9404982490
+              <a href="tel:+919370494134" style={{ color: 'inherit', textDecoration: 'none' }}>
+                +91 93704 94134
               </a>
             </strong>
           </p>
           <p style={{ fontSize: '0.88rem', marginBottom: '14px' }}>
             ✉️{' '}
-            <a href="mailto:admissions@setuias.in" style={{ color: 'inherit', textDecoration: 'none' }}>
-              admissions@setuias.in
+            <a href="mailto:Setuias19@gmail.com" style={{ color: 'inherit', textDecoration: 'none' }}>
+              Setuias19@gmail.com
             </a>
           </p>
           <button className="btn-enroll" onClick={() => onOpenEnroll('UPSC CSE 2026-27')}>Book Free Counselling</button>
