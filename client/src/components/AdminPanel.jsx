@@ -60,10 +60,10 @@ export default function AdminPanel({ portalData, onRefreshPortal }) {
     e.preventDefault();
     setError('');
     const cleaned = recoveryId.trim().toLowerCase();
-    if (cleaned === 'setuowner' || cleaned === '9404982490' || cleaned === '+919404982490' || cleaned.includes('@')) {
-      setStatusMsg('Recovery verified for Admin ID "setuowner". Active Master Password: SetuAdmin@9699 (You can also contact Helpline: +91 9404982490).');
+    if (cleaned === 'setuowner' || cleaned === '9370494134' || cleaned === '+919370494134' || cleaned.includes('@')) {
+      setStatusMsg('Recovery verified for Admin ID "setuowner". Active Master Password: SetuAdmin@9699 (You can also contact Helpline: +91 9370494134).');
     } else {
-      setError('Enter Admin Username (setuowner), registered helpline (9404982490), or official email.');
+      setError('Enter Admin Username (setuowner), registered helpline (9370494134), or official email.');
     }
   };
 
@@ -252,7 +252,7 @@ export default function AdminPanel({ portalData, onRefreshPortal }) {
                 className="admin-inp"
                 value={recoveryId}
                 onChange={(e) => setRecoveryId(e.target.value)}
-                placeholder="Enter setuowner or 9404982490"
+                placeholder="Enter setuowner or 9370494134"
                 required
               />
               <button type="submit" className="btn-enroll" style={{ width: '100%', justifyContent: 'center', padding: '12px' }}>
