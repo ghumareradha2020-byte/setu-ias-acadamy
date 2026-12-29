@@ -154,7 +154,7 @@ function AppContent() {
       {/* Floating WhatsApp & Call Buttons (+91 9370494134) */}
       <div className="floating-contact">
         <a
-          href="https://wa.me/919404982490?text=Hello%20SETU%20IAS,%20I%20want%20details%20about%20UPSC/MPSC%20admissions."
+          href="https://wa.me/919370494134?text=Hello%20SETU%20IAS,%20I%20want%20details%20about%20UPSC/MPSC%20admissions."
           target="_blank"
           rel="noreferrer"
           className="float-btn float-whatsapp"
