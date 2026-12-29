@@ -105,15 +105,12 @@ export default function HomePage({ portalData, dbConnected, onOpenEnroll }) {
           <div className="crimson-divider"></div>
         </div>
 
-        <div className="whats-new-grid">
+       <div className="whats-new-grid">
           <div>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '14px' }}>
               <h3 style={{ fontSize: '1.35rem', color: 'var(--navy-900)', display: 'flex', alignItems: 'center', gap: '8px' }}>
                 <Bell size={20} color="#991B1B" /> Latest Announcements
               </h3>
-              <span className="no-translate" style={{ fontSize: '0.72rem', background: dbConnected ? '#10B981' : '#F59E0B', color: '#061024', padding: '3px 9px', borderRadius: '999px', fontWeight: 800 }}>
-                {dbConnected ? 'POSTGRESQL LIVE' : 'LIVE'}
-              </span>
             </div>
             <div className="whats-new-box">
               {portalData.announcements.map((item) => (
