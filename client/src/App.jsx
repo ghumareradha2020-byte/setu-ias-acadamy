@@ -177,7 +177,7 @@ function AppContent() {
               </span>
               <h3 style={{ marginTop: '8px', fontSize: '1.35rem' }}>Guidance &amp; Mock Interview Programme 2026</h3>
               <p style={{ fontSize: '0.84rem', color: '#E2E8F0', marginTop: '4px' }}>
-                Multiple Mock Sessions • DAF Analysis • Interaction with Officers &amp; Experts • Helpline: +91 9404982490
+                Multiple Mock Sessions • DAF Analysis • Interaction with Officers &amp; Experts • Helpline: +91 9370494134
               </p>
             </div>
             <div className="modal-body">
