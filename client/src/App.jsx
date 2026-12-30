@@ -38,7 +38,7 @@ function ScrollToTop() {
 function AppContent() {
   const location = useLocation();
   const navigate = useNavigate();
-  const API_URL = import.meta.env.VITE_API_URL || 'https://setu-ias-academy-server.vercel.app';
+  const API_URL = import.meta.env.VITE_API_URL || 'https://setu-ias-acadamy-server.vercel.app';
   const [lang, setLang] = useState(() => localStorage.getItem('setu_ias_lang') || 'en');
   const [portalData, setPortalData] = useState(FALLBACK_PORTAL_DATA);
   const [dbConnected, setDbConnected] = useState(false);
