@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Lock, PlusCircle, Trash2, ArrowLeft, Youtube, Bell, Award, LogOut, ExternalLink, Database, KeyRound } from 'lucide-react';
 
@@ -12,6 +12,9 @@ export default function AdminPanel({ portalData, onRefreshPortal }) {
   const [statusMsg, setStatusMsg] = useState('');
   const [forgotMode, setForgotMode] = useState(false);
   const [recoveryId, setRecoveryId] = useState('');
+  const [resetToken, setResetToken] = useState('');
+  const [newPassword, setNewPassword] = useState('');
+  const [confirmPassword, setConfirmPassword] = useState('');
   const [activeTab, setActiveTab] = useState('announcements');
   const [loading, setLoading] = useState(false);
 
@@ -19,18 +22,21 @@ export default function AdminPanel({ portalData, onRefreshPortal }) {
   const [vidForm, setVidForm] = useState({ title: '', faculty: 'SETU IAS Faculty', time: 'Just Now', youtubeUrl: '' });
   const [topForm, setTopForm] = useState({ name: '', rank: '', photo: '', quote: '' });
 
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const t = params.get('resetToken');
+    if (t) setResetToken(t);
+  }, []);
+
   const handleLogin = async (e) => {
     e.preventDefault();
     setError('');
     setStatusMsg('');
-    const cleanUser = username.trim();
-    const cleanPass = password.trim();
-
     try {
       const res = await fetch(`${API_URL}/api/admin/login`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ username: cleanUser, password: cleanPass })
+        body: JSON.stringify({ username: username.trim(), password: password.trim() })
       });
       const data = await res.json();
       if (res.ok && data.token) {
@@ -38,32 +44,61 @@ export default function AdminPanel({ portalData, onRefreshPortal }) {
         setToken(data.token);
         return;
       }
-      if (cleanUser === 'setuowner' && cleanPass === 'SetuAdmin@9699') {
-        const localToken = 'setu-local-owner-session';
-        sessionStorage.setItem('setu_pg_admin_token', localToken);
-        setToken(localToken);
-        return;
-      }
-      setError(data.error || 'Access Denied! Invalid credentials.');
+      setError(data.error || 'Invalid Admin Username or Password.');
     } catch {
-      if (cleanUser === 'setuowner' && cleanPass === 'SetuAdmin@9699') {
-        const localToken = 'setu-local-owner-session';
-        sessionStorage.setItem('setu_pg_admin_token', localToken);
-        setToken(localToken);
-      } else {
-        setError('Invalid Admin Username or Password.');
-      }
+      setError('Server la connect hot nahi. Thodya velane parat try kar.');
     }
   };
 
-  const handleForgotSubmit = (e) => {
+  const handleForgotSubmit = async (e) => {
     e.preventDefault();
     setError('');
-    const cleaned = recoveryId.trim().toLowerCase();
-    if (cleaned === 'setuowner' || cleaned === '9370494134' || cleaned === '+919370494134' || cleaned.includes('@')) {
-      setStatusMsg('Recovery verified for Admin ID "setuowner". Active Master Password: SetuAdmin@9699 (You can also contact Helpline: +91 9370494134).');
-    } else {
-      setError('Enter Admin Username (setuowner), registered helpline (9370494134), or official email.');
+    setStatusMsg('');
+    setLoading(true);
+    try {
+      await fetch(`${API_URL}/api/admin/forgot-password`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: recoveryId.trim().toLowerCase() })
+      });
+    } catch {}
+    setLoading(false);
+    setStatusMsg('Ha email owner cha asel, tar password reset link tya email var pathavli ahe. Inbox ani Spam check kar.');
+  };
+
+  const handleResetSubmit = async (e) => {
+    e.preventDefault();
+    setError('');
+    setStatusMsg('');
+    if (newPassword.length < 8) {
+      setError('Password kiman 8 aksharancha thev.');
+      return;
+    }
+    if (newPassword !== confirmPassword) {
+      setError('Donhi password sarkhe nahit.');
+      return;
+    }
+    setLoading(true);
+    try {
+      const res = await fetch(`${API_URL}/api/admin/reset-password`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ token: resetToken, newPassword })
+      });
+      const data = await res.json();
+      if (res.ok && data.success) {
+        setStatusMsg('Password badalla ahe. Ata navin password ne login kar.');
+        setResetToken('');
+        setNewPassword('');
+        setConfirmPassword('');
+        window.history.replaceState({}, '', '/owner-console');
+      } else {
+        setError(data.error || 'Reset link expire zali ahe. Parat Forgot Password kar.');
+      }
+    } catch {
+      setError('Server la connect hot nahi. Thodya velane parat try kar.');
+    } finally {
+      setLoading(false);
     }
   };
 
@@ -200,102 +235,51 @@ export default function AdminPanel({ portalData, onRefreshPortal }) {
             Authorized login for SETU IAS Admin Console.
           </p>
 
-          {!forgotMode ? (
+          {resetToken ? (
+            <form onSubmit={handleResetSubmit}>
+              <label className="admin-lbl">New Password</label>
+              <input type="password" className="admin-inp" value={newPassword} onChange={(e) => setNewPassword(e.target.value)} placeholder="Enter new password" required />
+              <label className="admin-lbl">Confirm New Password</label>
+              <input type="password" className="admin-inp" value={confirmPassword} onChange={(e) => setConfirmPassword(e.target.value)} placeholder="Parat toch password tak" required />
+              <button type="submit" disabled={loading} className="btn-enroll" style={{ width: '100%', justifyContent: 'center', padding: '12px' }}>
+                {loading ? 'Saving...' : 'Set New Password'}
+              </button>
+              {statusMsg && <p style={{ color: '#10B981', marginTop: '12px', fontWeight: 600, fontSize: '0.84rem' }}>{statusMsg}</p>}
+              {error && <p style={{ color: '#EF4444', marginTop: '12px', fontWeight: 700, fontSize: '0.85rem' }}>{error}</p>}
+            </form>
+          ) : !forgotMode ? (
             <form onSubmit={handleLogin}>
               <label className="admin-lbl">Admin Username</label>
-              <input
-                type="text"
-                className="admin-inp"
-                value={username}
-                onChange={(e) => setUsername(e.target.value)}
-                placeholder="Enter admin username"
-                required
-              />
+              <input type="text" className="admin-inp" value={username} onChange={(e) => setUsername(e.target.value)} placeholder="Enter admin username" required />
               <label className="admin-lbl">Admin Password</label>
-              <input
-                type="password"
-                className="admin-inp"
-                value={password}
-                onChange={(e) => setPassword(e.target.value)}
-                placeholder="Enter password"
-                required
-              />
+              <input type="password" className="admin-inp" value={password} onChange={(e) => setPassword(e.target.value)} placeholder="Enter password" required />
               <div style={{ display: 'flex', justifyContent: 'flex-end', marginBottom: '12px' }}>
-                <button
-                  type="button"
-                  onClick={() => { setForgotMode(true); setError(''); setStatusMsg(''); }}
-                  style={{
-                    background: 'transparent',
-                    border: 'none',
-                    color: '#F59E0B',
-                    fontSize: '0.82rem',
-                    fontWeight: 700,
-                    cursor: 'pointer',
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    gap: '5px'
-                  }}
-                >
+                <button type="button" onClick={() => { setForgotMode(true); setError(''); setStatusMsg(''); }} style={{ background: 'transparent', border: 'none', color: '#F59E0B', fontSize: '0.82rem', fontWeight: 700, cursor: 'pointer', display: 'inline-flex', alignItems: 'center', gap: '5px' }}>
                   <KeyRound size={14} /> Forgot Password?
                 </button>
               </div>
               <button type="submit" className="btn-enroll" style={{ width: '100%', justifyContent: 'center', padding: '12px' }}>
                 Unlock Console
               </button>
+              {statusMsg && <p style={{ color: '#10B981', marginTop: '12px', fontWeight: 600, fontSize: '0.84rem' }}>{statusMsg}</p>}
               {error && <p style={{ color: '#EF4444', marginTop: '12px', fontWeight: 700, fontSize: '0.85rem' }}>{error}</p>}
             </form>
           ) : (
             <form onSubmit={handleForgotSubmit}>
-              <label className="admin-lbl">Admin Username / Phone / Email</label>
-              <input
-                type="text"
-                className="admin-inp"
-                value={recoveryId}
-                onChange={(e) => setRecoveryId(e.target.value)}
-                placeholder="Enter setuowner or 9370494134"
-                required
-              />
-              <button type="submit" className="btn-enroll" style={{ width: '100%', justifyContent: 'center', padding: '12px' }}>
-                Recover Password
+              <label className="admin-lbl">Owner Email</label>
+              <input type="email" className="admin-inp" value={recoveryId} onChange={(e) => setRecoveryId(e.target.value)} placeholder="Enter owner email" required />
+              <button type="submit" disabled={loading} className="btn-enroll" style={{ width: '100%', justifyContent: 'center', padding: '12px' }}>
+                {loading ? 'Sending...' : 'Send Reset Link'}
               </button>
-              {statusMsg && (
-                <p style={{ color: '#10B981', marginTop: '12px', fontWeight: 600, fontSize: '0.84rem', lineHeight: 1.5 }}>
-                  {statusMsg}
-                </p>
-              )}
+              {statusMsg && <p style={{ color: '#10B981', marginTop: '12px', fontWeight: 600, fontSize: '0.84rem', lineHeight: 1.5 }}>{statusMsg}</p>}
               {error && <p style={{ color: '#EF4444', marginTop: '12px', fontWeight: 700, fontSize: '0.85rem' }}>{error}</p>}
-              <button
-                type="button"
-                onClick={() => { setForgotMode(false); setError(''); setStatusMsg(''); }}
-                style={{
-                  marginTop: '14px',
-                  background: 'transparent',
-                  border: 'none',
-                  color: '#94A3B8',
-                  cursor: 'pointer',
-                  fontSize: '0.84rem',
-                  textDecoration: 'underline'
-                }}
-              >
+              <button type="button" onClick={() => { setForgotMode(false); setError(''); setStatusMsg(''); }} style={{ marginTop: '14px', background: 'transparent', border: 'none', color: '#94A3B8', cursor: 'pointer', fontSize: '0.84rem', textDecoration: 'underline' }}>
                 Back to Login
               </button>
             </form>
           )}
 
-          <button
-            onClick={() => navigate('/')}
-            style={{
-              marginTop: '18px',
-              background: 'transparent',
-              border: 'none',
-              color: '#94A3B8',
-              cursor: 'pointer',
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: '6px',
-              fontSize: '0.84rem'
-            }}
-          >
+          <button onClick={() => navigate('/')} style={{ marginTop: '18px', background: 'transparent', border: 'none', color: '#94A3B8', cursor: 'pointer', display: 'inline-flex', alignItems: 'center', gap: '6px', fontSize: '0.84rem' }}>
             <ArrowLeft size={15} /> Return to Public Website
           </button>
         </div>
@@ -392,11 +376,7 @@ export default function AdminPanel({ portalData, onRefreshPortal }) {
             {portalData.videos.map((v) => (
               <div key={v.id} className="admin-item-row">
                 <div style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
-                  <img
-                    src={`https://img.youtube.com/vi/${v.videoId}/mqdefault.jpg`}
-                    alt={v.title}
-                    style={{ width: '84px', height: '54px', borderRadius: '8px', objectFit: 'cover' }}
-                  />
+                  <img src={`https://img.youtube.com/vi/${v.videoId}/mqdefault.jpg`} alt={v.title} style={{ width: '84px', height: '54px', borderRadius: '8px', objectFit: 'cover' }} />
                   <div>
                     <div style={{ fontWeight: 700, fontSize: '0.9rem' }}>{v.title}</div>
                     <div style={{ fontSize: '0.78rem', color: '#94A3B8' }}>{v.faculty} • ID: {v.videoId}</div>
