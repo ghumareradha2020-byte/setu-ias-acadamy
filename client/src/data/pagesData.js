@@ -377,60 +377,66 @@ export const PAGE_CONTENT = {
       { q: 'Do the same senior faculty teach both offline Pune batches and online batches?', a: 'Yes, our online batches are live-streamed directly from the Pune classroom taught by the exact same senior faculty team.' }
     ]
   },
-  'publications': {
-    tag: 'ABOUT SETU IAS • MAGAZINES',
-    title: 'Monthly Magazines & Digital Publications',
-    subtitle: 'Free and subscription-based monthly current affairs magazines, Yojana/Kurukshetra summaries, and Mains compendiums.',
+     'publications': {
+    tag: 'ABOUT SETU IAS • PUBLICATIONS',
+    title: 'Books by Sumit Sir & SETU IAS Publications',
+    subtitle: 'Sumit Sir yanchi books ata Amazon var available aahet. Khali dilelya link var click karun direct order kara.',
     heroImg: 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1400&q=80',
     overview: {
-      heading: 'Monthly Current Affairs & Mains Value-Addition Publications',
+      heading: 'Books by Sumit Konde Sir',
       image: 'https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=900&q=80',
       paragraphs: [
-        'Our Academic Research Desk publishes monthly and annual revision compendiums that distill The Hindu, Indian Express, PIB, Yojana, Kurukshetra, and Lokrajya into crisp GS-categorized notes.',
-        'Every edition includes Prelims practice MCQs, Mains model questions, government scheme trackers, and international relations maps.'
+        'SETU IAS che Founder Sumit Konde Sir yanchi books UPSC ani MPSC aspirants sathi lihili aahet.',
+        'He books Amazon var available aahet. Khali table madhe dilelya link var click karun tumhi direct Amazon varun book order karu shakta.'
       ],
       highlights: [
-        'SETU Manthan Monthly Magazine available in free downloadable PDF format',
-        'Mains 365 Issue-Based Compendiums before UPSC & MPSC Mains',
-        'Special Maharashtra Economic Survey & Budget Summary in Marathi & English',
-        'CSAT & Aptitude Formula Handbook for quick pre-exam revision'
+        'Geography Optional PYQ with Model Answers',
+        'Mastering Answer Writing',
+        'Amazon varun direct home delivery'
       ]
     },
     cards: [
       {
-        badge: 'MONTHLY MAGAZINE',
+        badge: 'SUMIT SIR BOOK 1',
         img: 'https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=80',
-        heading: 'SETU Manthan — Monthly Current Affairs',
-        body: 'Comprehensive monthly compilation of national, international, economic, and Maharashtra state affairs categorized GS-paper wise.',
-        bullets: ['GS-I to GS-IV Segregated Articles', '100 Monthly Prelims Practice MCQs', 'Yojana & Kurukshetra Gist'],
-        meta: 'Free PDF + Print Edition'
+        heading: 'Sumit Sir Book 1',
+        body: 'He book Amazon var available aahe. Order karnyasathi khali table madhil pahilya link var click kara.',
+        bullets: ['By Sumit Konde Sir', 'UPSC / MPSC Aspirants Sathi', 'Buy on Amazon'],
+        meta: 'https://amzn.in/d/0dyu0gG2',
+        link: 'https://amzn.in/d/0dyu0gG2',
+        linkLabel: 'Buy on Amazon'
       },
       {
-        badge: 'MAINS COMPENDIUM',
+        badge: 'SUMIT SIR BOOK 2',
         img: 'https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=80',
-        heading: 'SETU Dnyan-Setu — Mains 365 Revision',
-        body: 'Issue-based editorial analysis with ready-to-use data points, committee recommendations, and model Mains questions.',
-        bullets: ['Supreme Court Judgments Digest', '2nd ARC & Committee Highlights', 'Ready Introductions & Conclusions'],
-        meta: 'UPSC & MPSC Mains'
+        heading: 'Sumit Sir Book 2',
+        body: 'He book Amazon var available aahe. Order karnyasathi khali table madhil dusrya link var click kara.',
+        bullets: ['By Sumit Konde Sir', 'UPSC / MPSC Aspirants Sathi', 'Buy on Amazon'],
+        meta: 'https://amzn.in/d/05uhCscd',
+        link: 'https://amzn.in/d/05uhCscd',
+        linkLabel: 'Buy on Amazon'
       },
       {
-        badge: 'CSAT & APTITUDE',
+        badge: 'SUMIT SIR BOOK 3',
         img: 'https://images.unsplash.com/photo-1521587760476-6c12a4b040da?auto=format&fit=crop&w=700&q=80',
-        heading: 'CSAT Formula & Reading Comprehension Handbook',
-        body: 'High-yield shortcuts for Quantitative Aptitude, Logical Reasoning, and Passage Inference.',
-        bullets: ['Passage Assumption & Inference Rules', 'Number System & Permutation Tricks', '10 Solved CSAT Practice Sets'],
-        meta: 'Prelims Paper-II'
+        heading: 'Sumit Sir Book 3',
+        body: 'He book Amazon var available aahe. Order karnyasathi khali table madhil tisrya link var click kara.',
+        bullets: ['By Sumit Konde Sir', 'UPSC / MPSC Aspirants Sathi', 'Buy on Amazon'],
+        meta: 'https://amzn.in/d/0h0ZJy62',
+        link: 'https://amzn.in/d/0h0ZJy62',
+        linkLabel: 'Buy on Amazon'
       }
     ],
-    tableTitle: 'Latest Digital Publications (Free Download)',
-    tableHeaders: ['Publication Title', 'Coverage', 'Format', 'Download'],
+    tableTitle: 'Buy Sumit Sir Books on Amazon',
+    tableHeaders: ['Book', 'Author', 'Buy Link'],
     tableRows: [
-      ['SETU IAS Course Prospectus 2026-27', 'All Batches & Fee Structure', 'PDF', '/pdfs/SETU_IAS_Prospectus_2026_27.pdf'],
-      ['UPSC Prelims 2026 GS-I Answer Key', 'Detailed Explanations', 'PDF', '/pdfs/UPSC_Prelims_2026_GS1_AnswerKey.pdf'],
-      ['Daily Current Affairs Revision Capsule', 'The Hindu, IE & PIB', 'PDF', '/pdfs/Daily_Current_Affairs_Capsule.pdf']
+      ['Sumit Sir Book 1', 'Sumit Konde', 'https://amzn.in/d/0dyu0gG2'],
+      ['Sumit Sir Book 2', 'Sumit Konde', 'https://amzn.in/d/05uhCscd'],
+      ['Sumit Sir Book 3', 'Sumit Konde', 'https://amzn.in/d/0h0ZJy62']
     ],
     faqs: [
-      { q: 'Are SETU IAS monthly current affairs PDFs free for all aspirants?', a: 'Yes, our daily editorial capsules and monthly digital magazines are freely downloadable from the Student Portal.' }
+      { q: 'He books kuthe miltil?', a: 'He 3 hi books Amazon var available aahet. Var dilelya link var click karun direct order kara.' },
+      { q: 'Kahi doubt asel tar konala call karu?', a: 'SETU IAS helpline var call kara: +91 93704 94134' }
     ]
   },
   'current-affairs': {
