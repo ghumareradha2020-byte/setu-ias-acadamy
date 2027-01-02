@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Lock } from 'lucide-react';
+import { Lock, Instagram, Send } from 'lucide-react';
 
 export default function Footer({ onOpenEnroll }) {
   return (
@@ -25,6 +25,68 @@ export default function Footer({ onOpenEnroll }) {
               Setuias19@gmail.com
             </a>
           </p>
+
+          <div style={{ display: 'flex', gap: '10px', marginTop: '18px', flexWrap: 'wrap' }}>
+            <a
+              href="https://www.instagram.com/setuias?knvt=OXgxMGQ1Y2NlMjFq&utm_source=qr"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                background: '#E1306C',
+                color: '#fff',
+                padding: '10px 16px',
+                borderRadius: '8px',
+                textDecoration: 'none',
+                fontWeight: 700,
+                fontSize: '0.9rem',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px'
+              }}
+            >
+              <Instagram size={18} /> Instagram
+            </a>
+
+            <a
+              href="https://t.me/setuias"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                background: '#229ED9',
+                color: '#fff',
+                padding: '10px 16px',
+                borderRadius: '8px',
+                textDecoration: 'none',
+                fontWeight: 700,
+                fontSize: '0.9rem',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px'
+              }}
+            >
+              <Send size={18} /> Telegram - SETU IAS
+            </a>
+
+            <a
+              href="https://t.me/sumitsirnotes"
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                background: '#229ED9',
+                color: '#fff',
+                padding: '10px 16px',
+                borderRadius: '8px',
+                textDecoration: 'none',
+                fontWeight: 700,
+                fontSize: '0.9rem',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '8px'
+              }}
+            >
+              <Send size={18} /> Telegram - Sumit Sir Notes
+            </a>
+          </div>
         </div>
 
         <div>
