@@ -6,6 +6,7 @@ import Header from './components/Header';
 import Footer from './components/Footer';
 import HomePage from './pages/HomePage';
 import SubPage from './pages/SubPage';
+import GalleryPage from './pages/GalleryPage';
 import AdminPanel from './components/AdminPanel';
 import { applySiteTranslation } from './utils/translator';
 
@@ -107,7 +108,6 @@ function AppContent() {
     setModalOpen(false);
   };
 
-  // Separate Page for Admin Console (/owner-console)
   if (location.pathname === '/owner-console') {
     return <AdminPanel portalData={portalData} onRefreshPortal={fetchPortalFromPostgres} />;
   }
@@ -130,6 +130,7 @@ function AppContent() {
             />
           }
         />
+        <Route path="/gallery" element={<GalleryPage />} />
         {SUBPAGE_ROUTES.map((routePath) => {
           const key = routePath.replace(/^\//, '');
           return (
@@ -151,7 +152,6 @@ function AppContent() {
 
       <Footer onOpenEnroll={openModalWithCourse} />
 
-      {/* Floating WhatsApp & Call Buttons (+91 9370494134) */}
       <div className="floating-contact">
         <a
           href="https://wa.me/919370494134?text=Hello%20SETU%20IAS,%20I%20want%20details%20about%20UPSC/MPSC%20admissions."
@@ -166,7 +166,6 @@ function AppContent() {
         </a>
       </div>
 
-      {/* Book An Appointment / Admission Guidance Popup Modal (Opens ONLY on button click) */}
       {modalOpen && (
         <div className="modal-backdrop show" onClick={(e) => e.target === e.currentTarget && setModalOpen(false)}>
           <div className="modal-box">
